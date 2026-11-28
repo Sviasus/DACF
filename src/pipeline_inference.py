@@ -35,6 +35,29 @@ except ImportError:
 
 MODELS_DIR = PROJECT_ROOT / "models"
 
+# Umbrales clínicos de calidad de señal fetal (bSQI) — Guardia dura H-11
+UMBRAL_BSQI_BLOQUEO = 0.45
+UMBRAL_BSQI_OPTIMO = 0.75
+VEREDICTO_NO_CONCLUYENTE = "Señal No Concluyente — Reposicionar Electrodos"
+
+
+def clasificar_calidad_bsqi(bsqi: float) -> str:
+    """
+    Clasifica la calidad bioeléctrica bSQI en tres niveles operativos (H-11):
+    - 'rechazado_ruido': bSQI < 0.45 (bloqueo estricto de veredicto diagnóstico automático)
+    - 'marginal_precaucion': 0.45 <= bSQI < 0.75 (calidad moderada, veredicto asistido con precaución)
+    - 'optimo': bSQI >= 0.75 (calidad óptima)
+    """
+    try:
+        val = float(bsqi)
+    except (TypeError, ValueError):
+        return "rechazado_ruido"
+    if not np.isfinite(val) or val < UMBRAL_BSQI_BLOQUEO:
+        return "rechazado_ruido"
+    if val < UMBRAL_BSQI_OPTIMO:
+        return "marginal_precaucion"
+    return "optimo"
+
 
 def _registrar_compatibilidad_sklearn():
     """Garantiza compatibilidad al deserializar artefactos entre versiones de scikit-learn."""
@@ -591,8 +614,10 @@ class DiagnosticoArritmiaFetalPipeline:
             v_empty = fb.get("vector", {})
             return {
                 "error": "Señal insuficiente o calidad muy baja para identificar complejos fQRS fetales.",
-                "diagnostico": "Señal No Concluyente — Calidad Insuficiente",
+                "diagnostico": VEREDICTO_NO_CONCLUYENTE,
                 "es_arritmia": None,
+                "bloqueado_por_sqi": True,
+                "nivel_calidad_bsqi": "rechazado_ruido",
                 "probabilidad_arritmia": 0.0,
                 "probabilidad_final": 0.0,
                 "probabilidad_media_ponderada": 0.0,
@@ -651,19 +676,31 @@ class DiagnosticoArritmiaFetalPipeline:
 
         tacograma_rr_rep = calcular_tacograma_rr(mejor_vis["picos_fqrs"], fs)
 
-        es_arritmia = int(prob_arritmia >= umbral_activo)
-        diagnostico_texto = (
-            "Patológico / Arritmia Fetal" if es_arritmia == 1 else "Ritmo Fetal Normal (Control)"
-        )
+        # Guardia dura H-11: si bSQI < 0.45 bloquear veredicto diagnóstico automático categórico
+        nivel_calidad_bsqi = clasificar_calidad_bsqi(sqi_global)
+        bloqueado_por_sqi = nivel_calidad_bsqi == "rechazado_ruido"
+
+        if bloqueado_por_sqi:
+            es_arritmia = None
+            diagnostico_texto = VEREDICTO_NO_CONCLUYENTE
+            confianza_pct = 0.0
+        else:
+            es_arritmia = int(prob_arritmia >= umbral_activo)
+            diagnostico_texto = (
+                "Patológico / Arritmia Fetal" if es_arritmia == 1 else "Ritmo Fetal Normal (Control)"
+            )
+            confianza_pct = (prob_arritmia if es_arritmia == 1 else (1.0 - prob_arritmia)) * 100.0
 
         return {
             "diagnostico": diagnostico_texto,
             "es_arritmia": es_arritmia,
+            "bloqueado_por_sqi": bloqueado_por_sqi,
+            "nivel_calidad_bsqi": nivel_calidad_bsqi,
             "probabilidad_arritmia": prob_arritmia * 100.0,
             "probabilidad_final": prob_arritmia,
             "probabilidad_media_ponderada": prob_wmean,
             "probabilidad_p75": prob_p75,
-            "confianza": (prob_arritmia if es_arritmia == 1 else (1.0 - prob_arritmia)) * 100.0,
+            "confianza": confianza_pct,
             "umbral_usado": umbral_activo,
             "sqi": sqi_global,
             "sqi_global": sqi_global,
