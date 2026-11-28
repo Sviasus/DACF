@@ -4,6 +4,41 @@ from scipy import stats  # type: ignore
 from scipy.integrate import trapezoid  # type: ignore
 
 
+ACOG_FIGO_BPM_MIN = 110.0
+ACOG_FIGO_BPM_MAX = 160.0
+
+
+def calcular_bradytachy_score(bpm_valor, bpm_min=ACOG_FIGO_BPM_MIN, bpm_max=ACOG_FIGO_BPM_MAX):
+    """
+    Calcula la penalización clínica continua fuera de la banda normocárdica fetal
+    obstétrica estándar ACOG/FIGO [110, 160] bpm:
+      - 0.0 dentro de [bpm_min, bpm_max]
+      - (bpm_min - bpm) si bpm < bpm_min (bradicardia)
+      - (bpm - bpm_max) si bpm > bpm_max (taquicardia)
+
+    Única fuente de verdad para entrenamiento, inferencia y evaluación externa.
+    Soporta escalares (int/float/np.number), listas/arrays NumPy y pandas.Series.
+    """
+    bpm_min = float(bpm_min)
+    bpm_max = float(bpm_max)
+    if bpm_min > bpm_max:
+        raise ValueError(f"bpm_min ({bpm_min}) no puede ser mayor que bpm_max ({bpm_max}).")
+
+    # Preservar pandas.Series (con su índice) sin imponer dependencia dura de pandas
+    if hasattr(bpm_valor, "__class__") and bpm_valor.__class__.__module__.startswith("pandas"):
+        serie = bpm_valor.astype(np.float64)
+        return np.maximum(0.0, bpm_min - serie) + np.maximum(0.0, serie - bpm_max)
+
+    if np.ndim(bpm_valor) == 0:
+        val = float(bpm_valor)
+        if np.isnan(val):
+            return float("nan")
+        return float(max(0.0, bpm_min - val) + max(0.0, val - bpm_max))
+
+    arr = np.asarray(bpm_valor, dtype=np.float64)
+    return np.maximum(0.0, bpm_min - arr) + np.maximum(0.0, arr - bpm_max)
+
+
 def _mediana_movil(arr, window=9):
     arr = np.asarray(arr, dtype=np.float64)
     n = len(arr)
@@ -214,7 +249,8 @@ def extraer_features_arritmia_clinica(rr_ms):
     - Compensatory_Pause_Ratio: Magnitud de pausa post-ectópica (P95(RR / RR_med) - 1).
     - CV_RR_Robust: Coeficiente de variación intercuartílico robusto (IQR / Mediana * 100).
     - nRMSSD: RMSSD normalizado por la duración del ciclo cardíaco (RMSSD / Mediana * 100).
-    - Bradytachy_Score: Desviación basal fuera del rango normocárdico fetal (115 - 160 bpm).
+    - Bradytachy_Score: Desviación basal fuera de la banda normocárdica fetal ACOG/FIGO
+      (110 - 160 bpm) calculada sobre BPM_mean mediante `calcular_bradytachy_score`.
     """
     if len(rr_ms) < 5:
         return {
@@ -229,7 +265,7 @@ def extraer_features_arritmia_clinica(rr_ms):
     med_local = _mediana_movil(rr_ms, window=9)
     ratios = rr_ms / (med_local + 1e-8)
     med_global = float(np.median(rr_ms))
-    bpm_med = 60000.0 / (med_global + 1e-8)
+    bpm_mean = float(np.mean(60000.0 / rr_ms))
 
     # Latidos con desviación rítmica significativa (>10% del ciclo basal local)
     ectopic_mask = np.abs(ratios - 1.0) > 0.10
@@ -247,8 +283,8 @@ def extraer_features_arritmia_clinica(rr_ms):
     rmssd = float(np.sqrt(np.mean(diff_rr ** 2)))
     n_rmssd = float((rmssd / (med_global + 1e-8)) * 100.0)
 
-    # Desviación basal fuera del rango normocárdico fetal basal a término (130 - 158 bpm)
-    bradytachy = float(max(0.0, 130.0 - bpm_med) + max(0.0, bpm_med - 158.0))
+    # Desviación basal fuera de la banda normocárdica obstétrica ACOG/FIGO (110 - 160 bpm)
+    bradytachy = float(calcular_bradytachy_score(bpm_mean))
 
     return {
         "Ectopic_Beat_Ratio": ectopic_ratio,
@@ -537,6 +573,10 @@ def extraer_vector_caracteristicas_completo(picos_indices, fs=1000.0, senal_crud
     feats.update(extraer_features_forma_distribucion(rr_ms))
     feats.update(extraer_features_energeticas_senal(rr_ms, senal=senal_cruda_o_fecg))
     feats.update(extraer_features_arritmia_clinica(rr_ms))
+    # Consistencia estricta inferencia-entrenamiento sobre la misma métrica BPM_mean (ACOG/FIGO 110-160 bpm)
+    feats["Bradytachy_Score"] = (
+        float(calcular_bradytachy_score(feats["BPM_mean"])) if len(rr_ms) >= 5 else 0.0
+    )
     feats.update(extraer_features_frecuenciales(rr_ms))
     feats.update(extraer_features_stft(rr_ms))
     feats.update(extraer_features_no_lineales(rr_ms))
