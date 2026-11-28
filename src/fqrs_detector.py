@@ -247,50 +247,105 @@ def detector_pan_tompkins_fetal(fecg_signal, fs=1000.0):
     return np.array(picos_filtrados, dtype=int)
 
 
-def calcular_sqi_senal_fetal(sig_1d, picos, fs=1000.0, bpm_materno=None, picos_maternos=None):
+def _detector_prominencia_fetal_secundario(sig_1d, fs=1000.0):
     """
-    Calcula un Índice de Calidad de Señal de Latidos Fetales (bSQI / Score Fisiológico)
-    en [0, 1] evaluando:
-    1. Frecuencia cardíaca mediana en el rango fetal fisiológico (110 - 190 bpm) y
-       desambiguación frente a la frecuencia cardíaca materna (`bpm_materno`).
-    2. Rechazo de coincidencia excesiva de fase con los picos maternos (`picos_maternos`).
-    3. Estabilidad del tacograma y SNR de los complejos QRS detectados.
+    Detector secundario independiente basado en prominencia morfológica en banda fQRS
+    (12-40 Hz) sobre el piso de ruido robusto (MAD + RMS recortado), sin derivada al
+    cuadrado ni supuestos de regularidad RR. Permite medir bSQI multi-detector en 1D.
     """
-    if len(picos) < 8:
+    s = np.asarray(sig_1d, dtype=np.float64).ravel()
+    if len(s) < int(0.5 * fs) or np.std(s) < 1e-8:
+        return np.array([], dtype=int)
+
+    nyq = 0.5 * fs
+    b, a = butter(3, [12.0 / nyq, min(40.0 / nyq, 0.99)], btype="bandpass")
+    sf = filtfilt(b, a, s)
+    centered = sf - float(np.median(sf))
+    abs_sf = np.abs(centered)
+
+    mad_sigma = float(np.median(abs_sf) * 1.4826)
+    p97 = float(np.percentile(abs_sf, 97))
+    bg_trim = centered[abs_sf <= p97]
+    rms_trim = float(np.sqrt(np.mean(bg_trim ** 2))) if len(bg_trim) > 50 else mad_sigma
+    sigma_ref = 0.55 * mad_sigma + 0.45 * rms_trim + 1e-8
+
+    dist = max(1, int(0.220 * fs))
+    pks, _ = find_peaks(
+        abs_sf,
+        height=3.5 * sigma_ref,
+        prominence=2.5 * sigma_ref,
+        distance=dist,
+    )
+    return np.asarray(pks, dtype=int)
+
+
+def calcular_sqi_senal_fetal(
+    sig_1d,
+    picos,
+    fs=1000.0,
+    bpm_materno=None,
+    picos_maternos=None,
+    picos_candidatos=None,
+):
+    """
+    Calcula un Índice de Calidad de Señal Eléctrica/Morfológica Fetal (bSQI) en [0, 1]
+    completamente desacoplado de la irregularidad arrítmica del ritmo (SIN penalizar
+    saltos RR por extrasístoles, bigeminismo, pausas compensatorias ni variabilidad HRV).
+
+    Evalúa cuatro pilares independientes:
+    (a) SNR morfológico de los complejos fQRS frente al piso de ruido basal (MAD/RMS)
+        calculado estrictamente fuera de las ventanas QRS (+/- 45 ms).
+    (b) Consenso bSQI mediante `_calcular_bsqi_consenso`: acuerdo con detector
+        morfológico secundario independiente y consenso inter-canal/componente cuando
+        se proveen `picos_candidatos` (>= 1 tren candidato adicional).
+    (c) Ausencia de sincronía de fase con picos maternos (`picos_maternos`) y rechazo
+        de bloqueo sobre la frecuencia cardíaca materna (`bpm_materno`).
+    (d) Cobertura temporal y frecuencia cardíaca fetal dentro de límites fisiológicos
+        amplios (60 - 240 bpm, tolerando bradicardia, taquicardia y extrasístoles).
+
+    Retorna:
+        (score_total, sqi): ambos en [0.0, 1.0]. `sqi` refleja directamente la calidad
+        eléctrica y validez fetal (rechazando ruido y captura materna).
+    """
+    sig_1d = np.asarray(sig_1d, dtype=np.float64).ravel()
+    picos = np.asarray(picos, dtype=int).ravel()
+    if len(sig_1d) < int(1.0 * fs) or len(picos) < 5 or np.std(sig_1d) < 1e-8:
         return 0.0, 0.0
 
+    fs = float(fs)
     duracion_s = len(sig_1d) / fs
+    picos = np.sort(picos[(picos >= 0) & (picos < len(sig_1d))])
+    if len(picos) < 5:
+        return 0.0, 0.0
+
+    # (d) Densidad y frecuencia cardíaca fetal en límites fisiológicos amplios (60-240 bpm)
+    # Rango RR [215, 1250] ms tolera acoplamiento prematuro ectópico y pausas compensatorias.
     rr_ms = (np.diff(picos) / fs) * 1000.0
-    valid_rr = rr_ms[(rr_ms >= 240.0) & (rr_ms <= 850.0)]
-    if len(valid_rr) < max(6, int(0.5 * len(rr_ms))):
+    valid_rr = rr_ms[(rr_ms >= 215.0) & (rr_ms <= 1250.0)]
+    if len(valid_rr) < max(4, int(0.45 * len(rr_ms))):
         return 0.0, 0.0
 
     med_rr = float(np.median(valid_rr))
     bpm_med = 60000.0 / (med_rr + 1e-8)
 
-    rel_diffs = np.abs(np.diff(valid_rr)) / (med_rr + 1e-8)
-    prop_estable = float(np.mean(rel_diffs < 0.18))
-    iqr_rr = float(np.percentile(valid_rr, 75) - np.percentile(valid_rr, 25))
-    rcv = iqr_rr / (med_rr + 1e-8)
-    regularidad = prop_estable * np.exp(-2.2 * max(0.0, rcv - 0.08))
-
     factor_frec = 1.0
-    if bpm_med < 105.0:
-        factor_frec *= 0.12
-    elif bpm_med < 114.0:
-        factor_frec *= 0.55
-    elif bpm_med > 205.0:
-        factor_frec *= 0.25
+    if bpm_med < 50.0 or bpm_med > 265.0:
+        factor_frec *= 0.10
+    elif bpm_med < 60.0:
+        factor_frec *= float(np.clip((bpm_med - 45.0) / 15.0, 0.15, 1.0))
+    elif bpm_med > 240.0:
+        factor_frec *= float(np.clip((265.0 - bpm_med) / 25.0, 0.15, 1.0))
 
-    if bpm_materno is not None and bpm_materno > 45.0:
-        if abs(bpm_med - bpm_materno) < 7.5:
-            factor_frec *= 0.08
-        elif abs(bpm_med - 2.0 * bpm_materno) < 6.0 and prop_estable < 0.65:
-            factor_frec *= 0.35
+    latidos_esperados = duracion_s * (bpm_med / 60.0)
+    cobertura = float(np.clip(len(valid_rr) / (0.80 * latidos_esperados + 1e-8), 0.0, 1.0))
 
-    if picos_maternos is not None and len(picos_maternos) >= 6:
-        pm_arr = np.asarray(picos_maternos, dtype=int)
-        tol_m = int(0.020 * fs)
+    # (c) Ausencia de sincronía con picos maternos y desambiguación frente a FC materna
+    factor_materno = 1.0
+    ratio_sync = None
+    if picos_maternos is not None and len(picos_maternos) >= 4:
+        pm_arr = np.sort(np.asarray(picos_maternos, dtype=int).ravel())
+        tol_m = int(0.032 * fs)
+
         idx_c = np.searchsorted(picos, pm_arr)
         coinc_m = 0
         for k, pm_val in enumerate(pm_arr):
@@ -299,23 +354,87 @@ def calcular_sqi_senal_fetal(sig_1d, picos, fs=1000.0, bpm_materno=None, picos_m
                 pos > 0 and abs(picos[pos - 1] - pm_val) <= tol_m
             ):
                 coinc_m += 1
-        ratio_coinc_materna = coinc_m / float(len(pm_arr))
-        if ratio_coinc_materna > 0.35:
-            factor_frec *= float(np.exp(-3.5 * (ratio_coinc_materna - 0.30)))
+        ratio_m_en_f = coinc_m / float(len(pm_arr))
 
-    latidos_esperados = duracion_s * (bpm_med / 60.0)
-    cobertura = min(1.0, len(valid_rr) / (0.85 * latidos_esperados + 1e-8))
+        idx_m = np.searchsorted(pm_arr, picos)
+        coinc_f = 0
+        for k, pf_val in enumerate(picos):
+            pos = idx_m[k]
+            if (pos < len(pm_arr) and abs(pm_arr[pos] - pf_val) <= tol_m) or (
+                pos > 0 and abs(pm_arr[pos - 1] - pf_val) <= tol_m
+            ):
+                coinc_f += 1
+        ratio_f_en_m = coinc_f / float(len(picos))
 
+        ratio_sync = max(ratio_m_en_f, ratio_f_en_m)
+        if ratio_sync > 0.25:
+            factor_materno *= float(np.exp(-5.0 * (ratio_sync - 0.25)))
+
+    if bpm_materno is not None and bpm_materno > 40.0:
+        if abs(bpm_med - bpm_materno) < 7.5:
+            if ratio_sync is None or ratio_sync > 0.22:
+                factor_materno *= 0.12
+            else:
+                # Si picos_maternos confirma independencia de fase, no destruir bradicardia fetal real
+                factor_materno *= 0.65
+        elif abs(bpm_med - 2.0 * bpm_materno) < 6.0 and ratio_sync is not None and ratio_sync > 0.35:
+            factor_materno *= 0.40
+
+    # (a) SNR morfológico de los complejos fQRS frente al ruido basal (MAD + RMS) fuera del QRS
     nyq = 0.5 * fs
     b, a = butter(2, [10.0 / nyq, min(38.0 / nyq, 0.99)], btype="bandpass")
-    s_f = np.abs(filtfilt(b, a, sig_1d))
-    amp_picos = np.median(s_f[picos])
-    piso_ruido = np.percentile(s_f, 65) + 1e-8
-    snr_norm = float(np.clip((amp_picos / piso_ruido - 1.5) / 6.0, 0.05, 1.0))
+    s_f = filtfilt(b, a, sig_1d)
+    abs_f = np.abs(s_f)
+    n_samples = len(s_f)
 
-    sqi = float(np.clip(regularidad * cobertura * (0.65 + 0.35 * snr_norm), 0.0, 1.0))
-    score_total = sqi * factor_frec
-    return score_total, sqi
+    w_qrs = int(0.045 * fs)
+    w_pk = int(0.015 * fs)
+    mask_bg = np.ones(n_samples, dtype=bool)
+    amps = np.empty(len(picos), dtype=np.float64)
+    for k, p in enumerate(picos):
+        mask_bg[max(0, p - w_qrs) : min(n_samples, p + w_qrs + 1)] = False
+        amps[k] = float(np.max(abs_f[max(0, p - w_pk) : min(n_samples, p + w_pk + 1)]))
+
+    bg = s_f[mask_bg] if int(np.sum(mask_bg)) > 100 else s_f
+    mad_bg = float(np.median(np.abs(bg - np.median(bg))) * 1.4826) + 1e-8
+    rms_bg = float(np.sqrt(np.mean(bg ** 2))) + 1e-8
+    ruido_basal = 0.45 * mad_bg + 0.55 * rms_bg
+
+    snr_med = float(np.median(amps)) / ruido_basal
+    snr_p25 = float(np.percentile(amps, 25)) / ruido_basal
+    snr_efectivo = 0.70 * snr_med + 0.30 * snr_p25
+    # Piso teórico de máximos locales de ruido gaussiano pasa-banda ~2.40 sigma
+    snr_score = float(np.clip(1.0 - np.exp(-max(0.0, snr_efectivo - 2.40) / 1.90), 0.0, 1.0))
+
+    # (b) Consenso bSQI: detector morfológico secundario + consenso inter-canal si se proveen candidatos
+    picos_sec = _detector_prominencia_fetal_secundario(sig_1d, fs=fs)
+    bsqi_dual = _calcular_bsqi_consenso(picos, picos_sec, fs=fs, tol_ms=35.0)
+
+    bsqi_inter = None
+    if picos_candidatos is not None:
+        acuerdos = []
+        for cand in picos_candidatos:
+            cand_arr = np.asarray(cand, dtype=int).ravel()
+            if len(cand_arr) >= 5:
+                acuerdos.append(_calcular_bsqi_consenso(picos, cand_arr, fs=fs, tol_ms=35.0))
+        if acuerdos:
+            bsqi_inter = float(max(acuerdos))
+
+    if bsqi_inter is not None:
+        bsqi_consenso = 0.50 * bsqi_dual + 0.50 * bsqi_inter
+    else:
+        bsqi_consenso = bsqi_dual
+
+    # Fusión híbrida (lineal + geométrica) para exigir tanto morfología limpia como consenso real
+    blend_lineal = 0.45 * snr_score + 0.55 * bsqi_consenso
+    blend_geom = float(np.sqrt(max(0.0, snr_score * bsqi_consenso)))
+    calidad_electrica = 0.50 * blend_lineal + 0.50 * blend_geom
+
+    sqi = float(np.clip(calidad_electrica * cobertura * factor_frec * factor_materno, 0.0, 1.0))
+    score_total = sqi
+    if bpm_materno is not None and bpm_materno > 40.0 and abs(bpm_med - bpm_materno) < 7.5:
+        score_total *= 0.25
+    return float(score_total), sqi
 
 
 def _calcular_bsqi_consenso(picos_a, picos_b, fs=1000.0, tol_ms=35.0):
@@ -343,8 +462,9 @@ def aislar_componente_fecg(signals, fs=1000.0, n_components=None, picos_maternos
     """
     Separa las fuentes bioeléctricas mediante FastICA y evalúa un banco de candidatos
     (componentes FastICA + canales abdominales post-sustracción SVD) seleccionando
-    aquel que maximiza el índice fisiológico de calidad fetal (bSQI + consenso inter-canal
-    + rechazo explícito de la frecuencia cardíaca materna).
+    aquel que maximiza el índice eléctrico/morfológico de calidad fetal (bSQI + consenso
+    inter-canal entre >=2 candidatos + rechazo explícito de sincronía materna), sin
+    penalizar irregularidades arrítmicas del intervalo RR.
     """
     signals = np.asarray(signals, dtype=np.float64)
     if signals.ndim == 1:
@@ -407,19 +527,39 @@ def aislar_componente_fecg(signals, fs=1000.0, n_components=None, picos_maternos
         candidatos_scores.append(sc)
         candidatos_sqi.append(sqi)
 
+    # Reevaluar con consenso inter-canal bSQI entre >=2 candidatos viables distintos
     n_cand = len(candidatos_sigs)
     scores_finales = np.array(candidatos_scores, dtype=np.float64)
+    sigs_norm = []
+    for s_c in candidatos_sigs:
+        sc_cent = s_c - np.mean(s_c)
+        norm_c = float(np.linalg.norm(sc_cent))
+        sigs_norm.append(sc_cent / norm_c if norm_c > 1e-8 else sc_cent)
+
     for i in range(n_cand):
-        if scores_finales[i] < 0.10:
+        if candidatos_scores[i] < 0.08 or len(candidatos_picos[i]) < 5:
             continue
-        acuerdos = []
+        picos_pares_distintos = []
+        picos_pares_todos = []
         for j in range(n_cand):
-            if i == j or scores_finales[j] < 0.15:
+            if i == j or candidatos_scores[j] < 0.12 or len(candidatos_picos[j]) < 5:
                 continue
-            acuerdos.append(_calcular_bsqi_consenso(candidatos_picos[i], candidatos_picos[j], fs=fs))
-        if acuerdos:
-            mejor_acuerdo = max(acuerdos)
-            scores_finales[i] *= (1.0 + 0.35 * mejor_acuerdo)
+            picos_pares_todos.append(candidatos_picos[j])
+            corr_ij = abs(float(np.dot(sigs_norm[i], sigs_norm[j])))
+            if corr_ij < 0.985:
+                picos_pares_distintos.append(candidatos_picos[j])
+
+        pares_eval = picos_pares_distintos if picos_pares_distintos else picos_pares_todos
+        if pares_eval:
+            sc_cons, _ = calcular_sqi_senal_fetal(
+                candidatos_sigs[i],
+                candidatos_picos[i],
+                fs=fs,
+                bpm_materno=bpm_materno,
+                picos_maternos=picos_maternos,
+                picos_candidatos=pares_eval,
+            )
+            scores_finales[i] = sc_cons
 
     mejor_global_idx = int(np.argmax(scores_finales))
     fecg_aislado = candidatos_sigs[mejor_global_idx]
