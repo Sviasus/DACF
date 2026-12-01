@@ -103,14 +103,14 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
       // Subtle ±10% physiological stability band around median/mean
       const bandHi = valToY(rrMedian * 1.1);
       const bandLo = valToY(rrMedian * 0.9);
-      ctx.fillStyle = 'rgba(40, 102, 75, 0.055)';
+      ctx.fillStyle = 'rgba(75, 126, 179, 0.065)';
       ctx.fillRect(padL, Math.max(padT, bandHi), pw, Math.min(padT + ph, bandLo) - Math.max(padT, bandHi));
 
       // Horizontal Y gridlines (4 ticks)
-      ctx.strokeStyle = 'rgba(27, 30, 29, 0.075)';
+      ctx.strokeStyle = 'rgba(58, 101, 148, 0.10)';
       ctx.lineWidth = 1;
       ctx.font = '400 10px "JetBrains Mono", monospace';
-      ctx.fillStyle = '#858B87';
+      ctx.fillStyle = '#7A8DA1';
       ctx.textAlign = 'right';
 
       for (let k = 0; k <= 4; k++) {
@@ -126,7 +126,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
       // Mean RR dashed reference
       const meanY = valToY(rrMean);
       ctx.save();
-      ctx.strokeStyle = 'rgba(40, 102, 75, 0.45)';
+      ctx.strokeStyle = 'rgba(38, 115, 85, 0.50)';
       ctx.setLineDash([4, 4]);
       ctx.beginPath();
       ctx.moveTo(padL, meanY);
@@ -135,8 +135,8 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
       ctx.restore();
 
       // Tachogram polyline
-      ctx.strokeStyle = '#2D4F6C';
-      ctx.lineWidth = 1.4;
+      ctx.strokeStyle = '#3B6F9E';
+      ctx.lineWidth = 1.5;
       ctx.lineJoin = 'round';
       ctx.beginPath();
       rr.forEach((v, i) => {
@@ -147,7 +147,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
       });
       ctx.stroke();
 
-      // Beat dots (highlighting ectopic jumps in Terracotta)
+      // Beat dots (highlighting ectopic jumps in Coral)
       const drawRegularDots = rr.length <= 180;
       rr.forEach((v, i) => {
         const isEct = ectopicFlags[i];
@@ -156,7 +156,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         const y = valToY(v);
         ctx.beginPath();
         ctx.arc(x, y, isEct ? 3.5 : 2.1, 0, Math.PI * 2);
-        ctx.fillStyle = isEct ? '#C44536' : '#2D4F6C';
+        ctx.fillStyle = isEct ? '#C94A42' : '#3B6F9E';
         ctx.fill();
       });
 
@@ -166,7 +166,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         const hv = rr[hoveredBeatIdx];
         const hy = valToY(hv);
 
-        ctx.strokeStyle = 'rgba(27, 30, 29, 0.28)';
+        ctx.strokeStyle = 'rgba(38, 83, 130, 0.30)';
         ctx.lineWidth = 1;
         ctx.beginPath();
         ctx.moveTo(hx, padT);
@@ -175,7 +175,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
 
         ctx.beginPath();
         ctx.arc(hx, hy, 4.8, 0, Math.PI * 2);
-        ctx.fillStyle = ectopicFlags[hoveredBeatIdx] ? '#C44536' : '#1B1E1D';
+        ctx.fillStyle = ectopicFlags[hoveredBeatIdx] ? '#C94A42' : '#265382';
         ctx.fill();
 
         const bpm = hv > 0 ? 60000 / hv : 0;
@@ -183,19 +183,19 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         ctx.font = '400 10px "JetBrains Mono", monospace';
         const tw = ctx.measureText(txt).width + 12;
         const bx = Math.min(w - tw - 4, Math.max(padL, hx - tw / 2));
-        ctx.fillStyle = 'rgba(250, 248, 244, 0.95)';
-        ctx.strokeStyle = 'rgba(27, 30, 29, 0.16)';
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.96)';
+        ctx.strokeStyle = 'rgba(75, 126, 179, 0.25)';
         ctx.beginPath();
-        ctx.roundRect(bx, padT + 2, tw, 19, 4);
+        ctx.roundRect(bx, padT + 2, tw, 19, 5);
         ctx.fill();
         ctx.stroke();
-        ctx.fillStyle = '#1B1E1D';
+        ctx.fillStyle = '#182635';
         ctx.textAlign = 'left';
         ctx.fillText(txt, bx + 6, padT + 14.5);
       }
 
       // X-axis beat index labels
-      ctx.fillStyle = '#858B87';
+      ctx.fillStyle = '#7A8DA1';
       ctx.font = '400 10px "JetBrains Mono", monospace';
       ctx.textAlign = 'left';
       ctx.fillText('Latido #1', padL, h - 7);
@@ -252,10 +252,10 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
       const msToPx = (ms: number) => (ms / dSpan) * side;
 
       // Subtle square grid
-      ctx.strokeStyle = 'rgba(27, 30, 29, 0.075)';
+      ctx.strokeStyle = 'rgba(58, 101, 148, 0.10)';
       ctx.lineWidth = 1;
       ctx.font = '400 9.8px "JetBrains Mono", monospace';
-      ctx.fillStyle = '#858B87';
+      ctx.fillStyle = '#7A8DA1';
 
       for (let k = 0; k <= 3; k++) {
         const v = dMin + (dSpan * k) / 3;
@@ -283,7 +283,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
 
       // Identity line RR_{n+1} = RR_n
       ctx.save();
-      ctx.strokeStyle = 'rgba(27, 30, 29, 0.22)';
+      ctx.strokeStyle = 'rgba(58, 101, 148, 0.24)';
       ctx.setLineDash([4, 4]);
       ctx.lineWidth = 1;
       ctx.beginPath();
@@ -299,9 +299,9 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         const rSd2 = Math.max(2, msToPx(sd2));
         const rSd1 = Math.max(2, msToPx(sd1));
 
-        ctx.fillStyle = 'rgba(122, 59, 83, 0.085)';
-        ctx.strokeStyle = '#7A3B53';
-        ctx.lineWidth = 1.6;
+        ctx.fillStyle = 'rgba(123, 76, 121, 0.095)';
+        ctx.strokeStyle = '#7B4C79';
+        ctx.lineWidth = 1.65;
         ctx.beginPath();
         ctx.ellipse(cx, cy, rSd2, rSd1, -Math.PI / 4, 0, Math.PI * 2);
         ctx.fill();
@@ -309,17 +309,15 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
 
         // Orthogonal SD2 (along y=x) and SD1 (perpendicular) semi-axis vectors
         const invSqrt2 = Math.SQRT1_2;
-        // SD2 vector (+1, -1 in screen space)
-        ctx.strokeStyle = '#2D4F6C';
-        ctx.lineWidth = 1.35;
+        ctx.strokeStyle = '#3B6F9E';
+        ctx.lineWidth = 1.4;
         ctx.beginPath();
         ctx.moveTo(cx - rSd2 * invSqrt2, cy + rSd2 * invSqrt2);
         ctx.lineTo(cx + rSd2 * invSqrt2, cy - rSd2 * invSqrt2);
         ctx.stroke();
 
-        // SD1 vector (+1, +1 in screen space)
-        ctx.strokeStyle = '#C44536';
-        ctx.lineWidth = 1.35;
+        ctx.strokeStyle = '#C94A42';
+        ctx.lineWidth = 1.4;
         ctx.beginPath();
         ctx.moveTo(cx - rSd1 * invSqrt2, cy - rSd1 * invSqrt2);
         ctx.lineTo(cx + rSd1 * invSqrt2, cy + rSd1 * invSqrt2);
@@ -340,8 +338,8 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         ctx.beginPath();
         ctx.arc(sx, sy, hoveredPairIdx === i ? 4.6 : isOutlier ? 3.1 : 2.5, 0, Math.PI * 2);
         ctx.fillStyle = isOutlier
-          ? 'rgba(196, 69, 54, 0.78)'
-          : 'rgba(45, 79, 108, 0.62)';
+          ? 'rgba(201, 74, 66, 0.80)'
+          : 'rgba(59, 111, 158, 0.65)';
         ctx.fill();
       }
 
@@ -354,18 +352,18 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         const txt = `(${vx.toFixed(0)}, ${vy.toFixed(0)} ms)`;
         ctx.font = '400 10px "JetBrains Mono", monospace';
         const tw = ctx.measureText(txt).width + 12;
-        ctx.fillStyle = 'rgba(250, 248, 244, 0.95)';
-        ctx.strokeStyle = 'rgba(27, 30, 29, 0.16)';
+        ctx.fillStyle = 'rgba(255, 255, 255, 0.96)';
+        ctx.strokeStyle = 'rgba(75, 126, 179, 0.25)';
         ctx.beginPath();
-        ctx.roundRect(ox + 6, oy + 6, tw, 19, 4);
+        ctx.roundRect(ox + 6, oy + 6, tw, 19, 5);
         ctx.fill();
         ctx.stroke();
-        ctx.fillStyle = '#1B1E1D';
+        ctx.fillStyle = '#182635';
         ctx.textAlign = 'left';
         ctx.fillText(txt, ox + 12, oy + 18.5);
       }
 
-      ctx.fillStyle = '#858B87';
+      ctx.fillStyle = '#7A8DA1';
       ctx.font = '400 9.5px "Plus Jakarta Sans", sans-serif';
       ctx.textAlign = 'right';
       ctx.fillText('RRₙ (ms)', ox + side, h - 3);
@@ -451,12 +449,12 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
       const normL = Math.max(padL, valToX(375));
       const normR = Math.min(padL + pw, valToX(545));
       if (normR > normL) {
-        ctx.fillStyle = 'rgba(40, 102, 75, 0.055)';
+        ctx.fillStyle = 'rgba(38, 115, 85, 0.065)';
         ctx.fillRect(normL, padT, normR - normL, ph);
       }
 
       // Baseline & horizontal guides
-      ctx.strokeStyle = 'rgba(27, 30, 29, 0.075)';
+      ctx.strokeStyle = 'rgba(58, 101, 148, 0.10)';
       ctx.lineWidth = 1;
       for (let g = 0; g <= 3; g++) {
         const gy = padT + (ph * g) / 3;
@@ -466,7 +464,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         ctx.stroke();
       }
 
-      // Histogram bars
+      // Histogram bars (pastel cerulean fill)
       for (let b = 0; b < numBins; b++) {
         if (counts[b] === 0) continue;
         const bx0 = valToX(xMin + b * binW) + 1;
@@ -475,15 +473,15 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
         const by = densToY(densities[b]);
         const bh = padT + ph - by;
 
-        ctx.fillStyle = 'rgba(45, 79, 108, 0.17)';
+        ctx.fillStyle = 'rgba(75, 126, 179, 0.22)';
         ctx.fillRect(bx0, by, bwPx, bh);
-        ctx.fillStyle = 'rgba(45, 79, 108, 0.55)';
+        ctx.fillStyle = 'rgba(75, 126, 179, 0.65)';
         ctx.fillRect(bx0, by, bwPx, 1.5);
       }
 
       // Smooth KDE curve
-      ctx.strokeStyle = '#7A3B53';
-      ctx.lineWidth = 1.75;
+      ctx.strokeStyle = '#7B4C79';
+      ctx.lineWidth = 1.85;
       ctx.beginPath();
       kdePts.forEach((pt, idx) => {
         const sx = valToX(pt.x);
@@ -497,9 +495,9 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
       const mx = valToX(rrMean);
       if (mx >= padL && mx <= padL + pw) {
         ctx.save();
-        ctx.strokeStyle = '#1F5E59';
+        ctx.strokeStyle = '#226B67';
         ctx.setLineDash([3, 3]);
-        ctx.lineWidth = 1.2;
+        ctx.lineWidth = 1.25;
         ctx.beginPath();
         ctx.moveTo(mx, padT);
         ctx.lineTo(mx, padT + ph);
@@ -509,7 +507,7 @@ export const FhrvSection: React.FC<FhrvSectionProps> = ({ fhrv, blockedBySqi }) 
 
       // X-axis ticks (ms)
       ctx.font = '400 10px "JetBrains Mono", monospace';
-      ctx.fillStyle = '#858B87';
+      ctx.fillStyle = '#7A8DA1';
       for (let k = 0; k <= 3; k++) {
         const xv = xMin + (xSpan * k) / 3;
         const sx = valToX(xv);

@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo, useRef, useState } from 'react';
 import {
+  Activity,
   ChevronDown,
   ChevronLeft,
   ChevronRight,
@@ -88,7 +89,6 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
     );
   }, [records, searchQuery]);
 
-  // Close popovers on outside click or Escape
   useEffect(() => {
     const handlePointerDown = (ev: MouseEvent) => {
       const target = ev.target as Node;
@@ -134,19 +134,30 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
   return (
     <header className="instrument-header">
       <div className="instrument-header-inner">
-        {/* Left: Calm Clinical Identity */}
+        {/* Cluster 1: Identity & System Status (Nielsen #1) */}
         <div className="brand-cluster">
-          <span className="brand-mark">
-            <span
-              className={`brand-pulse-dot ${modelLoaded ? 'ready' : ''}`}
-              title={modelLoaded ? 'Motor clínico activo' : 'Conectando con motor clínico'}
-            />
-            CardioFetal
-          </span>
-          <span className="brand-sub">ni-fECG · TS-SVD</span>
+          <div className="brand-emblem" aria-hidden="true">
+            <Activity size={16} strokeWidth={1.85} />
+          </div>
+          <div className="brand-text-stack">
+            <span className="brand-mark">
+              CardioFetal
+              <span
+                className={`brand-pulse-dot ${isLoading ? 'busy' : modelLoaded ? 'ready' : ''}`}
+                title={
+                  isLoading
+                    ? 'Procesando señal fetal...'
+                    : modelLoaded
+                      ? 'Motor clínico activo'
+                      : 'Conectando con motor clínico'
+                }
+              />
+            </span>
+            <span className="brand-sub">Monitor ni-fECG · TS-SVD</span>
+          </div>
         </div>
 
-        {/* Center-Left: Dataset & Upload Switcher */}
+        {/* Cluster 2: Data Source Selector */}
         <nav className="source-switcher" aria-label="Fuente de señal electrocardiográfica">
           {PRESET_ORDER.map(({ id, fallbackLabel }) => {
             const ds = datasets[id];
@@ -168,12 +179,12 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
             className={`source-btn ${activeSource === 'upload' ? 'active' : ''}`}
             onClick={() => onSelectSource('upload')}
           >
-            <Upload size={13.5} strokeWidth={1.6} />
+            <Upload size={13.5} strokeWidth={1.7} />
             Subir Archivo
           </button>
         </nav>
 
-        {/* Right: Patient Stepper + Clinical Threshold + bSQI Status */}
+        {/* Cluster 3: Patient Navigation + Threshold + Signal Quality */}
         <div className="instrument-controls">
           {activeSource !== 'upload' && records.length > 0 && (
             <div className="patient-nav-group" ref={recordPopoverRef}>
@@ -185,7 +196,7 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
                 title="Paciente anterior"
                 aria-label="Paciente anterior"
               >
-                <ChevronLeft size={16} strokeWidth={1.6} />
+                <ChevronLeft size={16} strokeWidth={1.7} />
               </button>
 
               <button
@@ -203,7 +214,7 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
                     {currentRecord.group_label}
                   </span>
                 )}
-                <ChevronDown size={14} strokeWidth={1.5} style={{ opacity: 0.65 }} />
+                <ChevronDown size={14} strokeWidth={1.6} style={{ opacity: 0.65 }} />
               </button>
 
               <button
@@ -214,7 +225,7 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
                 title="Siguiente paciente"
                 aria-label="Siguiente paciente"
               >
-                <ChevronRight size={16} strokeWidth={1.6} />
+                <ChevronRight size={16} strokeWidth={1.7} />
               </button>
 
               {recordMenuOpen && currentDataset && (
@@ -270,8 +281,6 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
             </div>
           )}
 
-          <div className="header-divider-v" aria-hidden="true" />
-
           {/* Real-Time Clinical Threshold Calibration */}
           <div style={{ position: 'relative' }} ref={thresholdPopoverRef}>
             <button
@@ -281,9 +290,9 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
               aria-expanded={thresholdMenuOpen}
               title="Calibrar punto de corte diagnóstico en tiempo real"
             >
-              <SlidersHorizontal size={14} strokeWidth={1.6} />
-              <span>Umbral</span>
-              <span className="mono" style={{ color: 'var(--ink-primary)', fontWeight: 500 }}>
+              <SlidersHorizontal size={13.5} strokeWidth={1.7} />
+              <span>Corte</span>
+              <span className="mono" style={{ color: 'var(--blue-deep)', fontWeight: 600 }}>
                 {formatPct(threshold, 1)}
               </span>
             </button>
@@ -316,7 +325,7 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
                   </span>
                   <span
                     className="mono"
-                    style={{ fontSize: '1.05rem', fontWeight: 500, color: 'var(--ink-primary)' }}
+                    style={{ fontSize: '1.05rem', fontWeight: 600, color: 'var(--blue-deep)' }}
                   >
                     {formatPct(threshold, 1)}
                   </span>
@@ -363,7 +372,7 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
             )}
           </div>
 
-          {/* Organic Signal Quality Indicator (bSQI) */}
+          {/* Signal Quality Indicator (bSQI) */}
           {bsqi !== null && qualityLevel !== null && (
             <div
               className={`bsqi-pill ${qualityLevel}`}
@@ -371,7 +380,7 @@ export const InstrumentHeader: React.FC<InstrumentHeaderProps> = ({
             >
               <span className="bsqi-pill-dot" />
               <span className="mono">bSQI {formatPct(bsqi, 1)}</span>
-              <span style={{ opacity: 0.75 }}>· {getBsqiBadgeLabel(qualityLevel)}</span>
+              <span style={{ opacity: 0.8 }}>· {getBsqiBadgeLabel(qualityLevel)}</span>
             </div>
           )}
         </div>

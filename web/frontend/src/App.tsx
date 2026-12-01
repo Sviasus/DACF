@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
-import { RefreshCw } from 'lucide-react';
+import { Activity, BarChart3, Layers, type LucideIcon, RefreshCw, Sparkles } from 'lucide-react';
 import {
   analyzePreset,
   analyzeUpload,
@@ -21,12 +21,38 @@ import type {
 } from './types/api';
 import { evaluateClientVerdict, safeNumber } from './utils/clinicalVerdict';
 
-type AnalyticalTab = 'fhrv' | 'shap' | 'windows';
+type WorkspaceTab = 'ecg' | 'fhrv' | 'shap' | 'windows';
 
-const ANALYTICAL_TABS: Array<{ id: AnalyticalTab; label: string }> = [
-  { id: 'fhrv', label: 'Dinámica del Ritmo (fHRV)' },
-  { id: 'shap', label: 'Explicabilidad Clínica (SHAP)' },
-  { id: 'windows', label: 'Secuencia Multiventana y Biomarcadores' },
+const WORKSPACE_TABS: Array<{
+  id: WorkspaceTab;
+  label: string;
+  hint: string;
+  Icon: LucideIcon;
+}> = [
+  {
+    id: 'ecg',
+    label: 'Monitor ECG Fetal',
+    hint: 'Señal abdominal, fECG aislado y complejos fQRS',
+    Icon: Activity,
+  },
+  {
+    id: 'fhrv',
+    label: 'Variabilidad (fHRV)',
+    hint: 'Tacograma RR, geometría de Poincaré y densidad',
+    Icon: BarChart3,
+  },
+  {
+    id: 'shap',
+    label: 'Explicabilidad (SHAP)',
+    hint: 'Contribución de cada biomarcador al veredicto',
+    Icon: Sparkles,
+  },
+  {
+    id: 'windows',
+    label: 'Ventanas y Biomarcadores',
+    hint: 'Secuencia de 60 s y tabla fisiológica completa',
+    Icon: Layers,
+  },
 ];
 
 export const App: React.FC = () => {
@@ -49,13 +75,14 @@ export const App: React.FC = () => {
   const [connectionError, setConnectionError] = useState<string | null>(null);
   const [analysisError, setAnalysisError] = useState<string | null>(null);
 
-  const [activeTab, setActiveTab] = useState<AnalyticalTab>('fhrv');
+  const [activeTab, setActiveTab] = useState<WorkspaceTab>('ecg');
   const [underlineStyle, setUnderlineStyle] = useState<{ left: number; width: number }>({
     left: 0,
     width: 0,
   });
 
-  const tabRefs = useRef<Record<AnalyticalTab, HTMLButtonElement | null>>({
+  const tabRefs = useRef<Record<WorkspaceTab, HTMLButtonElement | null>>({
+    ecg: null,
     fhrv: null,
     shap: null,
     windows: null,
@@ -132,7 +159,6 @@ export const App: React.FC = () => {
       const dsMap = catalogRes.datasets ?? {};
       setDatasets(dsMap);
 
-      // Select initial clinical preset
       const initialDsKey: 'nifea' | 'cinc_a' | 'cinc_b' = dsMap.nifea
         ? 'nifea'
         : dsMap.cinc_a
@@ -167,7 +193,6 @@ export const App: React.FC = () => {
     };
   }, [initializeSystem]);
 
-  // Measure sliding underline for lower analytical tabs
   const syncTabUnderline = useCallback(() => {
     const el = tabRefs.current[activeTab];
     if (!el) return;
@@ -238,7 +263,6 @@ export const App: React.FC = () => {
     }
   };
 
-  // Real-time 0 ms client verdict evaluation respecting H-11 and clinical threshold
   const evaluatedVerdict = useMemo(() => {
     if (!analysis?.verdict) return null;
     const rawBsqi = safeNumber(analysis.verdict.bsqi ?? analysis.summary?.bsqi, 0);
@@ -251,6 +275,8 @@ export const App: React.FC = () => {
     });
   }, [analysis, bsqiThresholds, threshold]);
 
+  const currentTabMeta = WORKSPACE_TABS.find((t) => t.id === activeTab);
+
   return (
     <div className="app-shell">
       {/* Subtle Top Progress Hairline During Signal Inference */}
@@ -261,17 +287,17 @@ export const App: React.FC = () => {
             top: 0,
             left: 0,
             right: 0,
-            height: 2,
+            height: 2.5,
             zIndex: 100,
             background:
-              'linear-gradient(90deg, transparent 0%, var(--trace-fecg) 50%, transparent 100%)',
+              'linear-gradient(90deg, transparent 0%, var(--blue-pastel) 50%, transparent 100%)',
             backgroundSize: '200% 100%',
-            animation: 'warmShimmer 1.1s linear infinite',
+            animation: 'warmShimmer 1.05s linear infinite',
           }}
         />
       )}
 
-      {/* Calm Instrument Header */}
+      {/* Calm Pastel-Blue Instrument Header */}
       <InstrumentHeader
         modelLoaded={modelLoaded}
         datasets={datasets}
@@ -297,14 +323,14 @@ export const App: React.FC = () => {
         />
       )}
 
-      {/* Main Clinical Workspace */}
+      {/* Main Clinical Workspace (2 Clear Gestalt Regions) */}
       <main style={{ flex: 1 }}>
         {connectionError ? (
-          <div className="editorial-container" style={{ paddingTop: '4rem', paddingBottom: '4rem' }}>
-            <div style={{ maxWidth: 560 }}>
+          <div className="editorial-container" style={{ paddingTop: '3.5rem', paddingBottom: '3.5rem' }}>
+            <div className="clinical-sheet" style={{ padding: '2rem', maxWidth: 580 }}>
               <div
                 className="serif"
-                style={{ fontSize: '1.85rem', marginBottom: '0.6rem', color: 'var(--ink-primary)' }}
+                style={{ fontSize: '1.75rem', marginBottom: '0.55rem', color: 'var(--ink-primary)' }}
               >
                 Servicio Clínico en Espera de Conexión
               </div>
@@ -323,50 +349,41 @@ export const App: React.FC = () => {
             </div>
           </div>
         ) : isBooting || (!analysis && isAnalyzing) ? (
-          /* Warm Alabaster Editorial Skeleton */
-          <div className="editorial-container" style={{ paddingTop: '2.6rem' }} aria-busy="true">
-            <div className="shimmer-line" style={{ width: 290, height: 14, marginBottom: '1.4rem' }} />
-            <div className="shimmer-line" style={{ width: '52%', height: 42, marginBottom: '1rem' }} />
-            <div className="shimmer-line" style={{ width: '68%', height: 16, marginBottom: '0.5rem' }} />
-            <div className="shimmer-line" style={{ width: '58%', height: 16, marginBottom: '2.4rem' }} />
-            <div
-              style={{
-                borderTop: '1px solid var(--hairline)',
-                borderBottom: '1px solid var(--hairline)',
-                padding: '1.3rem 0',
-                display: 'grid',
-                gridTemplateColumns: 'repeat(5, 1fr)',
-                gap: '1.5rem',
-                marginBottom: '2.6rem',
-              }}
-            >
-              {Array.from({ length: 5 }).map((_, i) => (
-                <div key={i}>
-                  <div className="shimmer-line" style={{ width: '65%', height: 12, marginBottom: 10 }} />
-                  <div className="shimmer-line" style={{ width: '48%', height: 26 }} />
-                </div>
-              ))}
+          <div className="editorial-container main-workspace-stack" aria-busy="true">
+            <div className="clinical-sheet" style={{ padding: '1.85rem' }}>
+              <div className="shimmer-line" style={{ width: 260, height: 14, marginBottom: '1.2rem' }} />
+              <div className="shimmer-line" style={{ width: '50%', height: 38, marginBottom: '0.9rem' }} />
+              <div className="shimmer-line" style={{ width: '65%', height: 15, marginBottom: '1.8rem' }} />
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: '1.2rem' }}>
+                {Array.from({ length: 4 }).map((_, i) => (
+                  <div key={i}>
+                    <div className="shimmer-line" style={{ width: '70%', height: 12, marginBottom: 8 }} />
+                    <div className="shimmer-line" style={{ width: '48%', height: 24 }} />
+                  </div>
+                ))}
+              </div>
             </div>
-            <div className="shimmer-line" style={{ width: '100%', height: 440, borderRadius: 6 }} />
+            <div className="clinical-sheet" style={{ padding: '1.85rem' }}>
+              <div className="shimmer-line" style={{ width: '100%', height: 420 }} />
+            </div>
           </div>
         ) : (
-          <>
+          <div
+            className="editorial-container main-workspace-stack"
+            style={{
+              opacity: isAnalyzing ? 0.72 : 1,
+              transition: 'opacity 0.25s var(--ease-editorial)',
+            }}
+          >
             {analysisError && (
-              <div className="editorial-container" style={{ paddingTop: '1.5rem' }}>
-                <div className="editorial-callout alerta">
-                  <strong>Aviso de procesamiento:</strong> {analysisError}
-                </div>
+              <div className="editorial-callout alerta">
+                <strong>Aviso de procesamiento:</strong> {analysisError}
               </div>
             )}
 
             {analysis && evaluatedVerdict && (
-              <div
-                style={{
-                  opacity: isAnalyzing ? 0.68 : 1,
-                  transition: 'opacity 0.25s var(--ease-editorial)',
-                }}
-              >
-                {/* 1. Editorial Verdict & Continuous Vital Signs Ribbon */}
+              <>
+                {/* TIER 1: Síntesis Clínica (Veredicto + 4 Signos Vitales) */}
                 <VerdictHero
                   analysis={analysis}
                   evaluated={evaluatedVerdict}
@@ -374,92 +391,103 @@ export const App: React.FC = () => {
                   onChangeThreshold={setThreshold}
                 />
 
-                {/* 2. 60 FPS High-DPI Fetal ECG Studio */}
-                <FecgCanvasStudio
-                  waveforms={analysis.waveforms}
-                  representativeWindow={analysis.representative_window}
-                  blockedBySqi={evaluatedVerdict.bloqueadoPorSqi}
-                />
-
-                {/* 3. Lower Analytical Sections with Sliding Underline */}
+                {/* TIER 2: Área de Exploración Focalizada (Divulgación Progresiva) */}
                 <section
-                  className="analytical-section editorial-container"
-                  aria-label="Análisis multiparamétrico y explicabilidad"
+                  className="workspace-sheet"
+                  aria-label="Exploración detallada de señal y biomarcadores"
                 >
-                  <div className="editorial-tabs-bar" role="tablist">
-                    {ANALYTICAL_TABS.map((tab) => {
-                      const isActive = activeTab === tab.id;
-                      return (
-                        <button
-                          key={tab.id}
-                          ref={(el) => {
-                            tabRefs.current[tab.id] = el;
-                          }}
-                          type="button"
-                          role="tab"
-                          aria-selected={isActive}
-                          className={`editorial-tab-btn ${isActive ? 'active' : ''}`}
-                          onClick={() => setActiveTab(tab.id)}
-                        >
-                          {tab.label}
-                        </button>
-                      );
-                    })}
-                    <div
-                      className="tab-sliding-underline"
-                      style={{
-                        transform: `translateX(${underlineStyle.left}px)`,
-                        width: `${underlineStyle.width}px`,
-                      }}
-                    />
+                  <div className="workspace-tabs-header">
+                    <div className="editorial-tabs-bar" role="tablist">
+                      {WORKSPACE_TABS.map(({ id, label, Icon }) => {
+                        const isActive = activeTab === id;
+                        return (
+                          <button
+                            key={id}
+                            ref={(el) => {
+                              tabRefs.current[id] = el;
+                            }}
+                            type="button"
+                            role="tab"
+                            aria-selected={isActive}
+                            className={`editorial-tab-btn ${isActive ? 'active' : ''}`}
+                            onClick={() => setActiveTab(id)}
+                          >
+                            <Icon size={15} strokeWidth={isActive ? 2 : 1.7} />
+                            <span>{label}</span>
+                          </button>
+                        );
+                      })}
+                      <div
+                        className="tab-sliding-underline"
+                        style={{
+                          transform: `translateX(${underlineStyle.left}px)`,
+                          width: `${underlineStyle.width}px`,
+                        }}
+                      />
+                    </div>
+
+                    {currentTabMeta && (
+                      <span className="workspace-tab-hint">{currentTabMeta.hint}</span>
+                    )}
                   </div>
 
-                  {activeTab === 'fhrv' && (
-                    <FhrvSection
-                      fhrv={analysis.fhrv}
-                      blockedBySqi={evaluatedVerdict.bloqueadoPorSqi}
-                    />
-                  )}
+                  <div className="workspace-panel-body" role="tabpanel">
+                    {activeTab === 'ecg' && (
+                      <FecgCanvasStudio
+                        waveforms={analysis.waveforms}
+                        representativeWindow={analysis.representative_window}
+                        blockedBySqi={evaluatedVerdict.bloqueadoPorSqi}
+                      />
+                    )}
 
-                  {activeTab === 'shap' && (
-                    <ShapSection
-                      analysisId={analysis.analysis_id}
-                      shapMeta={analysis.shap_meta}
-                      blockedBySqiClient={evaluatedVerdict.bloqueadoPorSqi}
-                      bsqi={evaluatedVerdict.bsqi}
-                      shapCache={shapCacheRef}
-                    />
-                  )}
+                    {activeTab === 'fhrv' && (
+                      <FhrvSection
+                        fhrv={analysis.fhrv}
+                        blockedBySqi={evaluatedVerdict.bloqueadoPorSqi}
+                      />
+                    )}
 
-                  {activeTab === 'windows' && (
-                    <WindowsBiomarkersSection
-                      windows={analysis.windows ?? []}
-                      biomarkers={analysis.biomarkers ?? []}
-                      representativeWindow={analysis.representative_window}
-                      threshold={threshold}
-                      bsqiBlockThreshold={bsqiThresholds.block}
-                    />
-                  )}
+                    {activeTab === 'shap' && (
+                      <ShapSection
+                        analysisId={analysis.analysis_id}
+                        shapMeta={analysis.shap_meta}
+                        blockedBySqiClient={evaluatedVerdict.bloqueadoPorSqi}
+                        bsqi={evaluatedVerdict.bsqi}
+                        shapCache={shapCacheRef}
+                      />
+                    )}
+
+                    {activeTab === 'windows' && (
+                      <WindowsBiomarkersSection
+                        windows={analysis.windows ?? []}
+                        biomarkers={analysis.biomarkers ?? []}
+                        representativeWindow={analysis.representative_window}
+                        threshold={threshold}
+                        bsqiBlockThreshold={bsqiThresholds.block}
+                      />
+                    )}
+                  </div>
                 </section>
-              </div>
+              </>
             )}
-          </>
+          </div>
         )}
       </main>
 
-      {/* Quiet Editorial Colophon */}
+      {/* Calm Colophon Footer */}
       <footer className="editorial-footer">
         <div className="editorial-container editorial-footer-inner">
           <span>
-            CardioFetal · Procesamiento bioeléctrico abdominal no invasivo (TS-SVD + FastICA +
-            Guardia bSQI H-11)
+            CardioFetal · Procesamiento no invasivo ni-fECG (TS-SVD + FastICA + Selector bSQI)
           </span>
           <span>
-            Instrumento de apoyo a la decisión clínica perinatal · No sustituye el criterio
-            cardiológico especializado
+            Sistema de apoyo clínico asistido · Guardia de calidad H-11 (bSQI &lt; 45%) y
+            explicabilidad H-07
           </span>
         </div>
       </footer>
     </div>
   );
 };
+
+export default App;

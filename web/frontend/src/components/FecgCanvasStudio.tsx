@@ -189,8 +189,8 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     ctx.save();
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
-    // Warm ECG Paper Background
-    ctx.fillStyle = '#FCFBF8';
+    // Clinical Light Sky-Paper Background
+    ctx.fillStyle = '#FAFBFD';
     ctx.fillRect(0, 0, mainW, mainH);
 
     const padLeft = 14;
@@ -218,7 +218,7 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
 
     // Fine 40ms 1mm grid when zoomed closely
     if (microStep) {
-      ctx.strokeStyle = 'rgba(196, 138, 114, 0.065)';
+      ctx.strokeStyle = 'rgba(75, 126, 179, 0.055)';
       ctx.lineWidth = 0.75;
       ctx.beginPath();
       const firstMicro = Math.ceil(vStart / microStep) * microStep;
@@ -231,7 +231,7 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     }
 
     // Minor vertical grid
-    ctx.strokeStyle = 'rgba(196, 138, 114, 0.13)';
+    ctx.strokeStyle = 'rgba(75, 126, 179, 0.11)';
     ctx.lineWidth = 0.85;
     ctx.beginPath();
     const firstMinor = Math.ceil(vStart / minorStep) * minorStep;
@@ -249,7 +249,7 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     ctx.stroke();
 
     // Major vertical grid + timestamps
-    ctx.strokeStyle = 'rgba(180, 112, 88, 0.24)';
+    ctx.strokeStyle = 'rgba(75, 126, 179, 0.22)';
     ctx.lineWidth = 1;
     ctx.beginPath();
     const firstMajor = Math.ceil(vStart / majorStep) * majorStep;
@@ -261,7 +261,7 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     ctx.stroke();
 
     // Track horizontal separator hairlines
-    ctx.strokeStyle = 'rgba(27, 30, 29, 0.11)';
+    ctx.strokeStyle = 'rgba(58, 101, 148, 0.18)';
     ctx.lineWidth = 1;
     ctx.beginPath();
     ctx.moveTo(0, trackH);
@@ -400,11 +400,11 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     }
 
     // Draw the 3 synchronized clinical tracks
-    drawWaveformTrack(abdArr, 0, ranges.abd, '#2D4F6C', 1.35);
-    drawWaveformTrack(fecgArr, 1, ranges.fecg, '#7A3B53', 1.4);
-    const track3ValToY = drawWaveformTrack(fecgArr, 2, ranges.fqrs, '#1F5E59', 1.35);
+    drawWaveformTrack(abdArr, 0, ranges.abd, '#3B6F9E', 1.4);
+    drawWaveformTrack(fecgArr, 1, ranges.fecg, '#7B4C79', 1.45);
+    const track3ValToY = drawWaveformTrack(fecgArr, 2, ranges.fqrs, '#226B67', 1.35);
 
-    // Draw circular Terracotta R-Peak markers on Track 3 + RR intervals at close zoom
+    // Draw circular Coral-Terracotta R-Peak markers on Track 3 + RR intervals at close zoom
     if (track3ValToY && fqrsT.length > 0) {
       const pStart = Math.max(0, lowerBound(fqrsT, vStart) - 1);
       ctx.save();
@@ -424,16 +424,16 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
 
         if (px >= padLeft - 8 && px <= padLeft + plotW + 8) {
           // Subtle vertical alignment guide inside Track 3
-          ctx.strokeStyle = 'rgba(196, 69, 54, 0.16)';
+          ctx.strokeStyle = 'rgba(201, 74, 66, 0.18)';
           ctx.lineWidth = 1;
           ctx.beginPath();
           ctx.moveTo(px, py + 5);
           ctx.lineTo(px, trackH * 3 - 8);
           ctx.stroke();
 
-          // Precision Terracotta R-Peak circle
-          ctx.fillStyle = 'rgba(196, 69, 54, 0.18)';
-          ctx.strokeStyle = '#C44536';
+          // Precision Coral R-Peak circle
+          ctx.fillStyle = 'rgba(201, 74, 66, 0.20)';
+          ctx.strokeStyle = '#C94A42';
           ctx.lineWidth = 1.75;
           ctx.beginPath();
           ctx.arc(px, py, 4.2, 0, Math.PI * 2);
@@ -448,7 +448,6 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
           if (rrMs > 180 && rrMs < 1200) {
             const midX = (timeToX(prevT) + px) * 0.5;
             if (midX > padLeft + 24 && midX < padLeft + plotW - 24) {
-              // Flag irregular jump compared to prior RR
               let isIrregular = false;
               if (k > 1) {
                 const prevRr = (prevT - fqrsT[k - 2]) * 1000;
@@ -456,7 +455,7 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
                   isIrregular = true;
                 }
               }
-              ctx.fillStyle = isIrregular ? '#B23A3A' : 'rgba(87, 92, 89, 0.78)';
+              ctx.fillStyle = isIrregular ? '#BE4646' : 'rgba(75, 94, 115, 0.85)';
               ctx.fillText(`${Math.round(rrMs)} ms`, midX, trackH * 3 - 6);
             }
           }
@@ -470,33 +469,32 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
       {
         num: '01',
         title: 'Derivación Abdominal Ch1 · Señal Preprocesada',
-        color: '#2D4F6C',
+        color: '#3B6F9E',
       },
       {
         num: '02',
         title: 'fECG Aislado · Sustracción Materna TS-SVD + FastICA',
-        color: '#7A3B53',
+        color: '#7B4C79',
       },
       {
         num: '03',
         title: 'Complejos fQRS Detectados · Pan-Tompkins Fetal Adaptativo',
-        color: '#1F5E59',
+        color: '#226B67',
       },
     ];
 
     trackLabels.forEach((lbl, idx) => {
       const ly = idx * trackH + 15;
-      // Subtle translucent paper backing behind label for crisp legibility
-      ctx.fillStyle = 'rgba(252, 251, 248, 0.84)';
-      ctx.fillRect(padLeft + 2, ly - 11, 370, 15);
+      ctx.fillStyle = 'rgba(250, 251, 253, 0.88)';
+      ctx.fillRect(padLeft + 2, ly - 11, 380, 15);
 
-      ctx.font = '500 10.5px "JetBrains Mono", monospace';
+      ctx.font = '600 10.5px "JetBrains Mono", monospace';
       ctx.fillStyle = lbl.color;
       ctx.textAlign = 'left';
       ctx.fillText(lbl.num, padLeft + 6, ly);
 
       ctx.font = '500 11.5px "Plus Jakarta Sans", sans-serif';
-      ctx.fillStyle = '#575C59';
+      ctx.fillStyle = '#4B5E73';
       ctx.fillText(lbl.title, padLeft + 28, ly);
     });
 
@@ -504,34 +502,33 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     const sweepT = viewRef.current.sweepT;
     if (sweepT >= vStart && sweepT <= vEnd && (isPlaying || sweepT > tMin + 0.02)) {
       const sx = timeToX(sweepT);
-      // Soft monitor wiper gap ahead of playhead when actively sweeping
       if (isPlaying) {
         const wipeW = Math.min(36, Math.max(14, (0.24 / vSpan) * plotW));
         const grad = ctx.createLinearGradient(sx, 0, sx + wipeW, 0);
-        grad.addColorStop(0, 'rgba(252, 251, 248, 0.88)');
-        grad.addColorStop(1, 'rgba(252, 251, 248, 0)');
+        grad.addColorStop(0, 'rgba(250, 251, 253, 0.90)');
+        grad.addColorStop(1, 'rgba(250, 251, 253, 0)');
         ctx.fillStyle = grad;
         ctx.fillRect(sx, 0, Math.min(wipeW, padLeft + plotW - sx), usableH);
       }
 
-      ctx.strokeStyle = '#7A3B53';
-      ctx.lineWidth = 1.6;
+      ctx.strokeStyle = '#4B7EB3';
+      ctx.lineWidth = 1.75;
       ctx.beginPath();
       ctx.moveTo(sx, 0);
       ctx.lineTo(sx, usableH);
       ctx.stroke();
 
-      ctx.fillStyle = '#7A3B53';
+      ctx.fillStyle = '#265382';
       ctx.beginPath();
-      ctx.arc(sx, 4, 3, 0, Math.PI * 2);
+      ctx.arc(sx, 4, 3.2, 0, Math.PI * 2);
       ctx.fill();
     }
 
     // Bottom Time Axis Labels
-    ctx.fillStyle = '#F7F4EE';
+    ctx.fillStyle = '#EFF5FB';
     ctx.fillRect(0, usableH + 1, mainW, bottomAxisH - 1);
     ctx.font = '400 10.5px "JetBrains Mono", monospace';
-    ctx.fillStyle = '#575C59';
+    ctx.fillStyle = '#4B5E73';
     ctx.textAlign = 'center';
     for (let t = firstMajor; t <= vEnd + 1e-6; t += majorStep) {
       const x = timeToX(t);
@@ -548,7 +545,6 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
       const abdVal = abdArr[sampleIdx] ?? 0;
       const fecgVal = fecgArr[sampleIdx] ?? 0;
 
-      // Local fetal BPM around cursor
       let localBpmTxt = '';
       if (fqrsT.length >= 2) {
         const pkIdx = lowerBound(fqrsT, ht);
@@ -561,7 +557,7 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
       }
 
       ctx.save();
-      ctx.strokeStyle = 'rgba(27, 30, 29, 0.35)';
+      ctx.strokeStyle = 'rgba(38, 83, 130, 0.38)';
       ctx.setLineDash([3, 3]);
       ctx.lineWidth = 1;
       ctx.beginPath();
@@ -570,22 +566,21 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
       ctx.stroke();
       ctx.restore();
 
-      // Floating readout pill in top-right
       const readout = `t ${ht.toFixed(3)} s  |  Abd ${abdVal >= 0 ? '+' : ''}${abdVal.toFixed(2)}  |  fECG ${fecgVal >= 0 ? '+' : ''}${fecgVal.toFixed(2)}${localBpmTxt}`;
       ctx.font = '400 10.8px "JetBrains Mono", monospace';
       const tw = ctx.measureText(readout).width + 18;
       const rx = mainW - padRight - tw;
       const ry = 8;
 
-      ctx.fillStyle = 'rgba(250, 248, 244, 0.94)';
-      ctx.strokeStyle = 'rgba(27, 30, 29, 0.16)';
+      ctx.fillStyle = 'rgba(255, 255, 255, 0.96)';
+      ctx.strokeStyle = 'rgba(75, 126, 179, 0.28)';
       ctx.lineWidth = 1;
       ctx.beginPath();
-      ctx.roundRect(rx, ry, tw, 22, 5);
+      ctx.roundRect(rx, ry, tw, 22, 6);
       ctx.fill();
       ctx.stroke();
 
-      ctx.fillStyle = '#1B1E1D';
+      ctx.fillStyle = '#182635';
       ctx.textAlign = 'left';
       ctx.fillText(readout, rx + 9, ry + 14.5);
     }
@@ -595,19 +590,18 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     // ------------ 2. 60-SECOND MINIMAP SCRUBBER ------------
     mctx.save();
     mctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    mctx.fillStyle = '#F5F2EB';
+    mctx.fillStyle = '#EFF5FB';
     mctx.fillRect(0, 0, miniW, miniH);
 
     const mPad = 14;
     const mW = Math.max(60, miniW - mPad * 2);
 
-    // Draw full 60s fECG envelope
     const buckets = Math.min(fecgArr.length, Math.floor(mW));
     const ptsPerB = fecgArr.length / Math.max(1, buckets);
     const fMin = ranges.fecg.min;
     const fSpan = Math.max(1e-6, ranges.fecg.max - fMin);
 
-    mctx.strokeStyle = 'rgba(122, 59, 83, 0.52)';
+    mctx.strokeStyle = 'rgba(75, 126, 179, 0.56)';
     mctx.lineWidth = 1;
     mctx.beginPath();
     for (let b = 0; b < buckets; b++) {
@@ -631,8 +625,7 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     }
     mctx.stroke();
 
-    // R-Peak density ticks along bottom of minimap
-    mctx.strokeStyle = 'rgba(196, 69, 54, 0.65)';
+    mctx.strokeStyle = 'rgba(201, 74, 66, 0.72)';
     mctx.lineWidth = 1;
     mctx.beginPath();
     for (let k = 0; k < fqrsT.length; k++) {
@@ -644,11 +637,10 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
     }
     mctx.stroke();
 
-    // Dim non-visible regions & frame active viewport window
     const winX = mPad + ((vStart - tMin) / totalDuration) * mW;
     const winW = Math.max(10, (vSpan / totalDuration) * mW);
 
-    mctx.fillStyle = 'rgba(27, 30, 29, 0.065)';
+    mctx.fillStyle = 'rgba(24, 38, 53, 0.055)';
     if (winX > mPad) {
       mctx.fillRect(mPad, 0, winX - mPad, miniH);
     }
@@ -656,16 +648,15 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
       mctx.fillRect(winX + winW, 0, mPad + mW - (winX + winW), miniH);
     }
 
-    mctx.fillStyle = 'rgba(255, 255, 255, 0.35)';
+    mctx.fillStyle = 'rgba(255, 255, 255, 0.58)';
     mctx.fillRect(winX, 2, winW, miniH - 4);
 
-    mctx.strokeStyle = 'rgba(27, 30, 29, 0.45)';
-    mctx.lineWidth = 1.25;
+    mctx.strokeStyle = '#4B7EB3';
+    mctx.lineWidth = 1.5;
     mctx.strokeRect(winX, 2, winW, miniH - 4);
 
-    // Minimap start/end labels
     mctx.font = '400 9.5px "JetBrains Mono", monospace';
-    mctx.fillStyle = '#858B87';
+    mctx.fillStyle = '#7A8DA1';
     mctx.textAlign = 'left';
     mctx.fillText(`${tMin.toFixed(0)}s`, mPad + 3, 11);
     mctx.textAlign = 'right';
@@ -956,194 +947,188 @@ export const FecgCanvasStudio: React.FC<FecgCanvasStudioProps> = ({
 
   if (!hasSignal) {
     return (
-      <section className="ecg-studio-section editorial-container">
-        <div className="editorial-callout">
-          No hay trazados electrocardiográficos reconstruidos disponibles para este registro.
-        </div>
-      </section>
+      <div className="editorial-callout">
+        No hay trazados electrocardiográficos reconstruidos disponibles para este registro.
+      </div>
     );
   }
 
   return (
-    <section className="ecg-studio-section" aria-label="Estudio electrocardiográfico fetal">
-      <div className="editorial-container">
-        <div className="ecg-studio-header">
-          <div>
-            <h2 className="section-heading">
-              Estudio Electrocardiográfico Fetal y Separación de Fuentes
-            </h2>
-            <p className="section-subcaption">
-              {representativeWindow ? (
-                <>
-                  Ventana clínica representativa{' '}
-                  <span className="mono">#{representativeWindow.ventana}</span> (
-                  <span className="mono">
-                    {representativeWindow.inicio_s.toFixed(0)}–
-                    {representativeWindow.fin_s.toFixed(0)} s
-                  </span>{' '}
-                  · bSQI <span className="mono">{formatPct(representativeWindow.bsqi, 1)}</span>)
-                </>
-              ) : (
-                <>Trazado sincronizado de 3 canales sobre papel milimetrado clínico</>
-              )}
-              {blockedBySqi && (
-                <span style={{ color: 'var(--accent-inconclusive)', marginLeft: '0.5rem' }}>
-                  · Precaución: segmento contaminado por ruido (bSQI &lt; 45%)
-                </span>
-              )}
-            </p>
-          </div>
-
-          {/* Fluid Studio Controls */}
-          <div className="ecg-toolbar">
-            <button
-              type="button"
-              className={`sweep-btn ${isPlaying ? 'playing' : ''}`}
-              onClick={handleTogglePlay}
-            >
-              {isPlaying ? (
-                <Pause size={13.5} strokeWidth={1.8} />
-              ) : (
-                <Play size={13.5} strokeWidth={1.8} />
-              )}
-              <span>{isPlaying ? 'Pausar Barrido' : 'Barrido Clínico'}</span>
-              <span className={`beat-flash-dot ${beatFlash ? 'pulse' : ''}`} />
-            </button>
-
-            <div className="segmented-scales" aria-label="Velocidad de barrido">
-              {([1, 0.5] as const).map((spd) => (
-                <button
-                  key={spd}
-                  type="button"
-                  className={`scale-chip ${sweepSpeed === spd ? 'active' : ''}`}
-                  onClick={() => setSweepSpeed(spd)}
-                  title={`Velocidad fisiológica ${spd}×`}
-                >
-                  {spd}×
-                </button>
-              ))}
-            </div>
-
-            <div className="segmented-scales" role="group" aria-label="Escala temporal">
-              {TIME_SCALES.map((sec) => (
-                <button
-                  key={sec}
-                  type="button"
-                  className={`scale-chip ${selectedPresetSpan === sec ? 'active' : ''}`}
-                  onClick={() => handleSelectTimeScale(sec)}
-                >
-                  {sec} s
-                </button>
-              ))}
-            </div>
-
-            <button
-              type="button"
-              className="icon-step-btn"
-              onClick={handleResetStudio}
-              title="Restablecer vista inicial (8 s)"
-              aria-label="Restablecer vista"
-            >
-              <RotateCcw size={14.5} strokeWidth={1.6} />
-            </button>
-          </div>
-        </div>
-      </div>
-
-      {/* Full-Width Editorial Paper Sheet within Container */}
-      <div className="editorial-container">
-        <div className="ecg-paper-frame">
-          <div
-            ref={mainWrapRef}
-            className="ecg-main-canvas-wrap"
-            onPointerDown={onMainPointerDown}
-            onPointerMove={onMainPointerMove}
-            onPointerUp={onMainPointerUpOrLeave}
-            onPointerCancel={onMainPointerUpOrLeave}
-            onPointerLeave={onMainPointerUpOrLeave}
-          >
-            <canvas ref={mainCanvasRef} className="ecg-canvas" />
-          </div>
-
-          {/* 60s Scrubber Minimap */}
-          <div
-            ref={miniWrapRef}
-            className="ecg-scrubber-wrap"
-            title="Minimapa de 60 s — haga clic o arrastre para desplazarse"
-            onPointerDown={(e) => {
-              e.currentTarget.setPointerCapture(e.pointerId);
-              dragRef.current = {
-                active: true,
-                mode: 'mini',
-                startX: e.clientX,
-                initialViewStart: viewRef.current.start,
-              };
-              scrubMinimapAt(e.clientX);
-            }}
-            onPointerMove={(e) => {
-              if (dragRef.current.active && dragRef.current.mode === 'mini') {
-                scrubMinimapAt(e.clientX);
-              }
-            }}
-            onPointerUp={(e) => {
-              if (dragRef.current.active) {
-                dragRef.current.active = false;
-                try {
-                  e.currentTarget.releasePointerCapture(e.pointerId);
-                } catch {
-                  // Ignore
-                }
-              }
-            }}
-          >
-            <canvas ref={miniCanvasRef} className="ecg-canvas" />
-          </div>
-        </div>
-
-        {/* Minimalist Legend & Interaction Guide */}
-        <div className="ecg-legend-footer">
-          <div className="legend-items">
-            <span className="legend-swatch-item">
-              <span className="legend-line" style={{ background: 'var(--trace-abd)' }} />
-              <span>Abdominal Ch1</span>
-            </span>
-            <span className="legend-swatch-item">
-              <span className="legend-line" style={{ background: 'var(--trace-fecg)' }} />
-              <span>fECG Aislado (TS-SVD + FastICA)</span>
-            </span>
-            <span className="legend-swatch-item">
-              <span className="legend-line" style={{ background: 'var(--trace-fqrs)' }} />
-              <span>Señal fQRS</span>
-            </span>
-            <span className="legend-swatch-item">
-              <span className="legend-rpeak-circle" />
-              <span>Picos R Fetales ({fqrsT.length})</span>
-            </span>
-            {mqrsT.length > 0 && (
-              <button
-                type="button"
-                onClick={() => setShowMqrs((v) => !v)}
-                style={{
-                  border: 'none',
-                  background: 'transparent',
-                  padding: 0,
-                  cursor: 'pointer',
-                  fontSize: '0.75rem',
-                  color: showMqrs ? 'var(--ink-primary)' : 'var(--ink-tertiary)',
-                  textDecoration: 'underline',
-                  textUnderlineOffset: 3,
-                }}
-              >
-                {showMqrs ? 'Ocultar marcas mQRS maternas' : 'Mostrar marcas mQRS maternas'}
-              </button>
+    <div style={{ animation: 'gentleReveal 0.35s var(--ease-editorial)' }}>
+      <div className="ecg-studio-header">
+        <div>
+          <h2 className="section-heading">
+            Trazado Electrocardiográfico Fetal y Separación de Fuentes
+          </h2>
+          <p className="section-subcaption">
+            {representativeWindow ? (
+              <>
+                Ventana clínica representativa{' '}
+                <span className="mono">#{representativeWindow.ventana}</span> (
+                <span className="mono">
+                  {representativeWindow.inicio_s.toFixed(0)}–
+                  {representativeWindow.fin_s.toFixed(0)} s
+                </span>{' '}
+                · bSQI <span className="mono">{formatPct(representativeWindow.bsqi, 1)}</span>)
+              </>
+            ) : (
+              <>Trazado sincronizado de 3 canales sobre papel milimetrado clínico</>
             )}
+            {blockedBySqi && (
+              <span style={{ color: 'var(--accent-inconclusive)', marginLeft: '0.5rem' }}>
+                · Precaución: segmento contaminado por ruido (bSQI &lt; 45%)
+              </span>
+            )}
+          </p>
+        </div>
+
+        {/* Fluid Studio Controls */}
+        <div className="ecg-toolbar">
+          <button
+            type="button"
+            className={`sweep-btn ${isPlaying ? 'playing' : ''}`}
+            onClick={handleTogglePlay}
+          >
+            {isPlaying ? (
+              <Pause size={13.5} strokeWidth={1.8} />
+            ) : (
+              <Play size={13.5} strokeWidth={1.8} />
+            )}
+            <span>{isPlaying ? 'Pausar Barrido' : 'Barrido Clínico'}</span>
+            <span className={`beat-flash-dot ${beatFlash ? 'pulse' : ''}`} />
+          </button>
+
+          <div className="segmented-scales" aria-label="Velocidad de barrido">
+            {([1, 0.5] as const).map((spd) => (
+              <button
+                key={spd}
+                type="button"
+                className={`scale-chip ${sweepSpeed === spd ? 'active' : ''}`}
+                onClick={() => setSweepSpeed(spd)}
+                title={`Velocidad fisiológica ${spd}×`}
+              >
+                {spd}×
+              </button>
+            ))}
           </div>
 
-          <span style={{ color: 'var(--ink-tertiary)', fontSize: '0.73rem' }}>
-            Arrastre para desplazar · Rueda para zoom preciso · Pase el cursor para medir amplitud
-          </span>
+          <div className="segmented-scales" role="group" aria-label="Escala temporal">
+            {TIME_SCALES.map((sec) => (
+              <button
+                key={sec}
+                type="button"
+                className={`scale-chip ${selectedPresetSpan === sec ? 'active' : ''}`}
+                onClick={() => handleSelectTimeScale(sec)}
+              >
+                {sec} s
+              </button>
+            ))}
+          </div>
+
+          <button
+            type="button"
+            className="icon-step-btn"
+            onClick={handleResetStudio}
+            title="Restablecer vista inicial (8 s)"
+            aria-label="Restablecer vista"
+          >
+            <RotateCcw size={14.5} strokeWidth={1.6} />
+          </button>
         </div>
       </div>
-    </section>
+
+      {/* Paper Frame inside Focused Workspace */}
+      <div className="ecg-paper-frame">
+        <div
+          ref={mainWrapRef}
+          className="ecg-main-canvas-wrap"
+          onPointerDown={onMainPointerDown}
+          onPointerMove={onMainPointerMove}
+          onPointerUp={onMainPointerUpOrLeave}
+          onPointerCancel={onMainPointerUpOrLeave}
+          onPointerLeave={onMainPointerUpOrLeave}
+        >
+          <canvas ref={mainCanvasRef} className="ecg-canvas" />
+        </div>
+
+        {/* 60s Scrubber Minimap */}
+        <div
+          ref={miniWrapRef}
+          className="ecg-scrubber-wrap"
+          title="Minimapa de 60 s — haga clic o arrastre para desplazarse"
+          onPointerDown={(e) => {
+            e.currentTarget.setPointerCapture(e.pointerId);
+            dragRef.current = {
+              active: true,
+              mode: 'mini',
+              startX: e.clientX,
+              initialViewStart: viewRef.current.start,
+            };
+            scrubMinimapAt(e.clientX);
+          }}
+          onPointerMove={(e) => {
+            if (dragRef.current.active && dragRef.current.mode === 'mini') {
+              scrubMinimapAt(e.clientX);
+            }
+          }}
+          onPointerUp={(e) => {
+            if (dragRef.current.active) {
+              dragRef.current.active = false;
+              try {
+                e.currentTarget.releasePointerCapture(e.pointerId);
+              } catch {
+                // Ignore
+              }
+            }
+          }}
+        >
+          <canvas ref={miniCanvasRef} className="ecg-canvas" />
+        </div>
+      </div>
+
+      {/* Minimalist Legend & Interaction Guide */}
+      <div className="ecg-legend-footer">
+        <div className="legend-items">
+          <span className="legend-swatch-item">
+            <span className="legend-line" style={{ background: 'var(--trace-abd)' }} />
+            <span>Abdominal Ch1</span>
+          </span>
+          <span className="legend-swatch-item">
+            <span className="legend-line" style={{ background: 'var(--trace-fecg)' }} />
+            <span>fECG Aislado (TS-SVD + FastICA)</span>
+          </span>
+          <span className="legend-swatch-item">
+            <span className="legend-line" style={{ background: 'var(--trace-fqrs)' }} />
+            <span>Señal fQRS</span>
+          </span>
+          <span className="legend-swatch-item">
+            <span className="legend-rpeak-circle" />
+            <span>Picos R Fetales ({fqrsT.length})</span>
+          </span>
+          {mqrsT.length > 0 && (
+            <button
+              type="button"
+              onClick={() => setShowMqrs((v) => !v)}
+              style={{
+                border: 'none',
+                background: 'transparent',
+                padding: 0,
+                cursor: 'pointer',
+                fontSize: '0.75rem',
+                color: showMqrs ? 'var(--blue-deep)' : 'var(--ink-tertiary)',
+                textDecoration: 'underline',
+                textUnderlineOffset: 3,
+              }}
+            >
+              {showMqrs ? 'Ocultar marcas mQRS maternas' : 'Mostrar marcas mQRS maternas'}
+            </button>
+          )}
+        </div>
+
+        <span style={{ color: 'var(--ink-tertiary)', fontSize: '0.73rem' }}>
+          Arrastre para desplazar · Rueda para zoom preciso · Pase el cursor para medir amplitud
+        </span>
+      </div>
+    </div>
   );
 };

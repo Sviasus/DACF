@@ -117,15 +117,16 @@ export const UploadSheet: React.FC<UploadSheetProps> = ({
           <div style={{ display: 'flex', alignItems: 'flex-start', gap: '1rem' }}>
             <div
               style={{
-                width: 38,
-                height: 38,
+                width: 40,
+                height: 40,
                 borderRadius: '50%',
-                background: 'var(--bg-band)',
+                background: 'var(--blue-soft)',
+                border: '1px solid var(--hairline)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 flexShrink: 0,
-                color: 'var(--ink-primary)',
+                color: 'var(--blue-deep)',
               }}
             >
               <Upload size={17} strokeWidth={1.6} />

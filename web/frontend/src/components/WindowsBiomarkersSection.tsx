@@ -75,10 +75,10 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
       const ratioToY = (r: number) => padT + ph - Math.min(1, Math.max(0, r)) * ph;
 
       // Subtle horizontal grid (0%, 50%, 100%)
-      ctx.strokeStyle = 'rgba(27, 30, 29, 0.075)';
+      ctx.strokeStyle = 'rgba(58, 101, 148, 0.10)';
       ctx.lineWidth = 1;
       ctx.font = '400 10px "JetBrains Mono", monospace';
-      ctx.fillStyle = '#858B87';
+      ctx.fillStyle = '#7A8DA1';
       ctx.textAlign = 'right';
 
       [0, 0.5, 1].forEach((r) => {
@@ -93,7 +93,7 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
       // Active Clinical Threshold Line (updates in 0ms as user slides threshold!)
       const thrY = ratioToY(threshold);
       ctx.save();
-      ctx.strokeStyle = 'rgba(178, 58, 58, 0.55)';
+      ctx.strokeStyle = 'rgba(190, 70, 70, 0.58)';
       ctx.setLineDash([5, 4]);
       ctx.lineWidth = 1.25;
       ctx.beginPath();
@@ -102,12 +102,12 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
       ctx.stroke();
       ctx.restore();
 
-      ctx.font = '400 9.5px "JetBrains Mono", monospace';
-      ctx.fillStyle = '#B23A3A';
+      ctx.font = '500 9.5px "JetBrains Mono", monospace';
+      ctx.fillStyle = '#BE4646';
       ctx.textAlign = 'right';
       ctx.fillText(`Corte ${(threshold * 100).toFixed(1)}%`, padL + pw - 4, Math.max(padT + 10, thrY - 5));
 
-      // Draw each window column: subtle SQI background bar + active highlight
+      // Draw each window column: subtle pastel SQI background bar + active highlight
       windows.forEach((win, i) => {
         const cx = idxToCenterX(i);
         const sqi = safeNumber(win.SQI, 0);
@@ -115,7 +115,7 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
         const isRep = representativeWindow?.ventana === win.ventana;
 
         if (isSelected) {
-          ctx.fillStyle = 'rgba(27, 30, 29, 0.048)';
+          ctx.fillStyle = 'rgba(75, 126, 179, 0.10)';
           ctx.fillRect(padL + colW * i + 2, padT - 6, Math.max(8, colW - 4), ph + 12);
         }
 
@@ -125,15 +125,15 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
         const sqiH = padT + ph - sqiY;
         ctx.fillStyle =
           sqi < bsqiBlockThreshold
-            ? 'rgba(79, 93, 107, 0.16)'
-            : 'rgba(40, 102, 75, 0.13)';
+            ? 'rgba(81, 101, 122, 0.18)'
+            : 'rgba(75, 126, 179, 0.22)';
         ctx.fillRect(cx - barW / 2, sqiY, barW, sqiH);
 
         // X-axis label
         ctx.font = isSelected
-          ? '500 10px "JetBrains Mono", monospace'
+          ? '600 10px "JetBrains Mono", monospace'
           : '400 9.8px "JetBrains Mono", monospace';
-        ctx.fillStyle = isSelected ? '#1B1E1D' : '#858B87';
+        ctx.fillStyle = isSelected ? '#265382' : '#7A8DA1';
         ctx.textAlign = 'center';
         const labelTxt =
           n <= 14 ? `${win.inicio_s.toFixed(0)}–${win.fin_s.toFixed(0)}s` : `#${win.ventana}`;
@@ -142,15 +142,15 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
         }
 
         if (isRep) {
-          ctx.font = '500 8.5px "Plus Jakarta Sans", sans-serif';
-          ctx.fillStyle = '#7A3B53';
+          ctx.font = '600 8.5px "Plus Jakarta Sans", sans-serif';
+          ctx.fillStyle = '#4B7EB3';
           ctx.fillText('REP', cx, padT - 4);
         }
       });
 
       // Connect valid windows' P(Arritmia) trajectory
-      ctx.strokeStyle = '#1B1E1D';
-      ctx.lineWidth = 1.45;
+      ctx.strokeStyle = '#265382';
+      ctx.lineWidth = 1.6;
       ctx.beginPath();
       let started = false;
       windows.forEach((win, i) => {
@@ -184,20 +184,20 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
         ctx.arc(cx, py, isSelected ? 5.2 : 3.8, 0, Math.PI * 2);
 
         if (!valid) {
-          ctx.fillStyle = '#FAF8F4';
-          ctx.strokeStyle = '#4F5D6B';
+          ctx.fillStyle = '#FAFBFD';
+          ctx.strokeStyle = '#51657A';
           ctx.lineWidth = 1.6;
           ctx.fill();
           ctx.stroke();
         } else {
-          let dotColor = '#28664B';
-          if (prob >= threshold) dotColor = '#B23A3A';
-          else if (prob >= Math.max(0, threshold - 0.1)) dotColor = '#A86212';
+          let dotColor = '#267355';
+          if (prob >= threshold) dotColor = '#BE4646';
+          else if (prob >= Math.max(0, threshold - 0.1)) dotColor = '#AD6817';
 
           ctx.fillStyle = dotColor;
           ctx.fill();
           if (isSelected) {
-            ctx.strokeStyle = '#FAF8F4';
+            ctx.strokeStyle = '#FFFFFF';
             ctx.lineWidth = 1.75;
             ctx.stroke();
           }
@@ -274,7 +274,7 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
                     width: 7,
                     height: 7,
                     borderRadius: '50%',
-                    background: 'var(--ink-primary)',
+                    background: 'var(--blue-deep)',
                     display: 'inline-block',
                   }}
                 />
@@ -286,7 +286,7 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
                     width: 8,
                     height: 11,
                     borderRadius: 2,
-                    background: 'rgba(40, 102, 75, 0.28)',
+                    background: 'rgba(75, 126, 179, 0.30)',
                     display: 'inline-block',
                   }}
                 />
@@ -309,14 +309,7 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
 
           <div
             ref={timelineWrapRef}
-            style={{
-              width: '100%',
-              height: 192,
-              borderTop: '1px solid var(--hairline)',
-              borderBottom: '1px solid var(--hairline)',
-              background: '#FCFBF8',
-              cursor: 'pointer',
-            }}
+            className="windows-canvas-frame"
             onClick={(e) => {
               const rect = e.currentTarget.getBoundingClientRect();
               const padL = 44;
@@ -334,19 +327,7 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
 
           {/* Selected Window Inline Readout Strip */}
           {activeWindow && (
-            <div
-              style={{
-                display: 'flex',
-                flexWrap: 'wrap',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                gap: '0.6rem 1.4rem',
-                padding: '0.75rem 0',
-                borderBottom: '1px solid var(--hairline)',
-                fontSize: '0.8rem',
-                color: 'var(--ink-secondary)',
-              }}
-            >
+            <div className="selected-window-strip">
               <div>
                 <strong style={{ color: 'var(--ink-primary)' }}>
                   Ventana #{activeWindow.ventana}
@@ -477,7 +458,7 @@ export const WindowsBiomarkersSection: React.FC<WindowsBiomarkersSectionProps> =
         ) : (
           <div className="biomarker-domains-grid">
             {groupedBiomarkers.map(([domainName, items]) => (
-              <div key={domainName}>
+              <div key={domainName} className="biomarker-domain-panel">
                 <h4 className="domain-group-title">{domainName}</h4>
                 <table className="biomarker-table">
                   <tbody>
