@@ -1,0 +1,2241 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 6 /Kids [ 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R ] >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier /Encoding /WinAnsiEncoding >>
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 12385 >>
+stream
+0.06 0.11 0.22 rg
+0.6 w
+38 691.89 519.28 116 re f
+0.14 0.56 0.88 rg
+0.6 w
+38 691.89 519.28 4 re f
+0.49 0.83 0.99 rg
+BT /F2 8 Tf 54 787.89 Td (AUDITOR\315A FORENSE DE INGENIER\315A BIOM\311DICA, DATOS Y MACHINE LEARNING) Tj ET
+1 1 1 rg
+BT /F2 15.2 Tf 54 767.89 Td (Auditor\355a Profunda del Proyecto DACF y Manejo Integral de Datasets) Tj ET
+0.82 0.88 0.95 rg
+BT /F1 9 Tf 54 750.89 Td (Trazabilidad proceso por proceso, particiones Train/Val/Test, an\341lisis exacto de CinC 2013 \(Set-A y Set-B\),) Tj ET
+0.82 0.88 0.95 rg
+BT /F1 9 Tf 54 737.89 Td (auditor\355a de artefactos en producci\363n, vac\355os metodol\363gicos detectados y hoja de ruta de implementaci\363n.) Tj ET
+0.22 0.33 0.49 RG
+0.6 w
+54 725.89 m 541.28 725.89 l S
+0.56 0.77 0.98 rg
+BT /F2 6.8 Tf 54 712.89 Td (REPOSITORIO AUDITADO) Tj ET
+0.96 0.98 1 rg
+BT /F1 7.9 Tf 54 701.89 Td (DACF / CardioFetal AI) Tj ET
+0.56 0.77 0.98 rg
+BT /F2 6.8 Tf 175.82 712.89 Td (BASES EN DISCO LOCAL) Tj ET
+0.96 0.98 1 rg
+BT /F1 7.9 Tf 175.82 701.89 Td (NIFEA\(26\) \267 CinC-A\(75\) \267 B\(99\)) Tj ET
+0.56 0.77 0.98 rg
+BT /F2 6.8 Tf 297.64 712.89 Td (TABLAS CSV AUDITADAS) Tj ET
+0.96 0.98 1 rg
+BT /F1 7.9 Tf 297.64 701.89 Td (features\(578\) \267 splits\(1200\)) Tj ET
+0.56 0.77 0.98 rg
+BT /F2 6.8 Tf 419.46 712.89 Td (FECHA DE AUDITOR\315A) Tj ET
+0.96 0.98 1 rg
+BT /F1 7.9 Tf 419.46 701.89 Td (27 de noviembre de 2026) Tj ET
+0.97 0.98 0.99 rg
+0.79 0.83 0.88 RG
+0.6 w
+38 629.89 123.82 50 re B
+0.02 0.58 0.4 rg
+0.6 w
+38 676.69 123.82 3.2 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 58.04 660.89 Td (24 Fetos \(525v\)) Tj ET
+0.25 0.32 0.42 rg
+BT /F2 6.7 Tf 44.42 647.89 Td (N\332CLEO ENTRENAMIENTO ML) Tj ET
+0.38 0.45 0.54 rg
+BT /F1 6.7 Tf 52.31 636.89 Td (12 ARR \(299v\) vs 12 NR \(226v\)) Tj ET
+0.97 0.98 0.99 rg
+0.79 0.83 0.88 RG
+0.6 w
+169.82 629.89 123.82 50 re B
+0.02 0.52 0.78 rg
+0.6 w
+169.82 676.69 123.82 3.2 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 179.86 660.89 Td (75 Set-A / 99 Set-B) Tj ET
+0.25 0.32 0.42 rg
+BT /F2 6.7 Tf 189.88 647.89 Td (CINC CHALLENGE 2013) Tj ET
+0.38 0.45 0.54 rg
+BT /F1 6.7 Tf 178.48 636.89 Td (Set-A: DSP+Test \267 Set-B: Circular) Tj ET
+0.97 0.98 0.99 rg
+0.79 0.83 0.88 RG
+0.6 w
+301.64 629.89 123.82 50 re B
+0.86 0.15 0.15 rg
+0.6 w
+301.64 676.69 123.82 3.2 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 329.32 660.89 Td (16 Hallazgos) Tj ET
+0.25 0.32 0.42 rg
+BT /F2 6.7 Tf 321.21 647.89 Td (PROBLEMAS Y VAC\315OS) Tj ET
+0.38 0.45 0.54 rg
+BT /F1 6.7 Tf 310.15 636.89 Td (4 Cr\355ticos \267 5 Altos \267 7 Med/Bajos) Tj ET
+0.97 0.98 0.99 rg
+0.79 0.83 0.88 RG
+0.6 w
+433.46 629.89 123.82 50 re B
+0.85 0.47 0.02 rg
+0.6 w
+433.46 676.69 123.82 3.2 re f
+0.06 0.09 0.16 rg
+BT /F2 11 Tf 444.31 660.89 Td (0 ARR en Test Fijo) Tj ET
+0.25 0.32 0.42 rg
+BT /F2 6.7 Tf 451.33 647.89 Td (BRECHA DE PARTICI\323N) Tj ET
+0.38 0.45 0.54 rg
+BT /F1 6.7 Tf 449.41 636.89 Td (OOF sin Hold-Out de arritmias) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 600.89 Td (1. Resumen Ejecutivo y Estado Real del Ecosistema) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 596.39 m 557.28 596.39 l S
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 578.99 Td (Se ejecut\363 una auditor\355a forense integral sobre el c\363digo fuente actual \(DACF/src/ y DACF/app.py\), los directorios de se\361ales) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 566.71 Td (crudas WFDB \(DACF/data/\), los conjuntos tabulares procesados \(.csv\) y los artefactos de Machine Learning serializados) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 554.43 Td (\(DACF/models/*.pkl\) del proyecto DACF \(CardioFetal AI\). La inspecci\363n demuestra que el proyecto atraves\363 una reingenier\355a) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 542.14 Td (importante en su motor DSP y en la construcci\363n del CSV maestro, pero mantiene contradicciones y vac\355os cr\355ticos entre) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 529.86 Td (m\363dulos nuevos, archivos legados, pruebas externas y la interfaz web.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 513.78 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 513.78 Td (Lo que S\315 fue saneado en el n\372cleo actual:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 234.17 513.78 Td (Se reemplaz\363 la antigua ventana destructiva de Hanning por sustracci\363n materna) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 501.95 Td (en subespacio SVD \(TS-SVD\) apoyada en el canal tor\341cico 'ECG' de NIFEA DB; se implement\363 un selector inteligente bSQI) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 490.12 Td (sobre 8 candidatos \(4 componentes FastICA + derivaciones abdominales post-SVD\); se excluyeron por hash MD5 los dos) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 478.28 Td (archivos duplicados de PhysioNet \(NR_13 == ARR_02 y NR_14 == NR_07\); se eliminaron los clones sint\351ticos \(_aug\) del) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 466.45 Td (archivo maestro dataset_features.csv \(hoy con 578 ventanas reales homog\351neas de 60 s\); y se incorpor\363 validaci\363n agrupada) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 454.62 Td (por paciente \(StratifiedGroupKFold y LeaveOneGroupOut\).) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 440.29 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 440.29 Td (Los problemas y vac\355os cr\355ticos que A\332N persisten:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 274.83 440.29 Td (\(1\) El clasificador entrena \372nicamente con 24 pacientes de NIFEA DB) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 428.46 Td (\(525 ventanas\), careciendo de un conjunto Test independiente con arritmias; \(2\) CinC 2013 Set-B se eval\372a mediante un) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 416.62 Td (procedimiento circular inv\341lido en procesar_set_b.py que inventa etiquetas sobre ruido sin filtro SQI y clasifica al 96.8% de la) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 404.79 Td (cohorte como patol\363gica; \(3\) model_trainer.py altera manualmente la f\363rmula de Bradytachy_Score solo durante la evaluaci\363n) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 392.96 Td (externa de CinC 2013 Set-A, modificando 9 de 36 controles \(25%\) respecto a lo que ejecuta app.py; \(4\) app.py trunca NIFEA) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 381.13 Td (DB a los primeros 60 s \(perdiendo arritmias parox\355sticas posteriores y omitiendo la agregaci\363n multiventana\) y eval\372a) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 369.3 Td (pacientes in-sample; y \(5\) permanece en disco dataset_features_splits.csv con fuga total de pacientes entre Train, Validation y) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 357.46 Td (Test.) Tj ET
+1 0.95 0.95 rg
+0.84 0.88 0.92 RG
+0.5 w
+38 276.39 519.28 75.44 re B
+0.86 0.15 0.15 rg
+0.6 w
+38 276.39 3.8 75.44 re f
+0.06 0.09 0.16 rg
+BT /F2 9 Tf 50 336.33 Td (Conclusi\363n Central sobre Qu\351 Datos Alimentan al Modelo) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 322.63 Td (Aunque en el proyecto aparecen cuatro bases de datos \(NIFEA DB, CinC Challenge 2013 Set-A, CinC Challenge 2013 Set-B y) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 311.07 Td (FECGSYNDB/ADFECGDB\), el modelo clasificador en producci\363n \(models/detector_arritmias_fetal.pkl\) entrena \372nica y) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 299.51 Td (exclusivamente con las 525 ventanas de 60 s extra\355das de los 24 pacientes \372nicos de NIFEA DB \(12 ARR y 12 NR\). Ning\372n) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 287.95 Td (registro de CinC 2013 \(ni Set-A ni Set-B\) ni de FECGSYNDB entra jam\341s al entrenamiento \(.fit\) del modelo.) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 251.39 Td (2. Inventario Forense de Bases de Datos y Archivos en Disco) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 246.89 m 557.28 246.89 l S
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 229.49 Td (Se verificaron f\355sicamente todos los directorios de datos del repositorio mediante lectura de cabeceras WFDB \(.hea\), conteo de) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 217.21 Td (muestras, frecuencias de muestreo, canales y sumas criptogr\341ficas MD5:) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+38 192.06 93.47 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 42.5 199.43 Td (Dataset / Archivo) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+131.47 192.06 109.05 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 135.97 199.43 Td (Ruta y Volumen Real) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+240.52 192.06 166.17 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 245.02 199.43 Td (Estructura T\351cnica de Se\361ales / Columnas) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+406.69 192.06 150.59 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 411.19 199.43 Td (Estado y Rol Real en el Proyecto) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 135.22 93.47 56.84 re B
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 181.66 Td (1. NIFEA DB) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 171.89 Td (\(PhysioNet nifeadb\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 135.22 109.05 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 181.66 Td (DACF/data/nifeadb/) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 171.89 Td (52 archivos \(26 .dat + 26) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 162.12 Td (.hea, 0 .fqrs\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 135.22 166.17 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 181.66 Td (ARR_01..12 \(12 arritmias\) y NR_01..14 \(14) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 171.89 Td (controles\). 6 canales \('ECG' tor\341cico materno) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 162.12 Td (+ Abdomen_1..5; ARR_10 tiene 5\). Fs=500 Hz) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 152.36 Td (en ARR_06..09 y 1000 Hz en los otros 22.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 142.59 Td (Duraci\363n: 7.35 a 32.05 min.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+406.69 135.22 150.59 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 181.66 Td (ACTIVO \227 \332nica fuente ML. \332nica base) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 171.89 Td (con diagn\363stico cl\355nico real de arritmia) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 162.12 Td (fetal \(ecocardiograf\355a\). Se excluyen) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 152.36 Td (NR_13 y NR_14 por duplicidad MD5) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 142.59 Td (exacta.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 78.38 93.47 56.84 re B
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 124.82 Td (2. CinC 2013 Set-A) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 115.05 Td (\(Challenge 2013\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 78.38 109.05 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 124.82 Td (DACF/data/cinc2013_real/se) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 115.05 Td (t-a/) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 105.28 Td (225 archivos \(75 .dat, 75) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 95.52 Td (.hea, 75 .fqrs\) + copia parcial) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 85.75 Td (a01 en data/cinc2013/) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 78.38 166.17 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 124.82 Td (Registros a01 a a75. 4 canales abdominales) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 115.05 Td (puros \(sin canal tor\341cico materno\). Fs=1000) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 105.28 Td (Hz, duraci\363n fija de 60.0 s \(60,000 muestras\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 95.52 Td (Incluye picos expertos \(.fqrs\), pero NO) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 85.75 Td (etiquetas de arritmia.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+406.69 78.38 150.59 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 124.82 Td (ACTIVO \227 Benchmark DSP y Test) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 115.05 Td (Especificidad. Eval\372a F1 de detecci\363n) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 105.28 Td (fQRS \(75 reg.\) y falsas alarmas externas) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 95.52 Td (asumiendo Target=0 \(36 reg. con SQI >=) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 85.75 Td (0.80\).) Tj ET
+0.8 0.84 0.89 RG
+0.5 w
+38 30 m 557.28 30 l S
+0.4 0.46 0.54 rg
+BT /F1 7.2 Tf 38 20 Td (Informe de Auditor\355a T\351cnica Integral \227 Proyecto DACF \(Detecci\363n No Invasiva de Arritmias Fetales\)) Tj ET
+0.2 0.28 0.4 rg
+BT /F2 7.4 Tf 509.03 20 Td (P\341gina 1 de 6) Tj ET
+
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 17592 >>
+stream
+0.78 0.83 0.88 RG
+0.6 w
+38 811.89 m 557.28 811.89 l S
+0.28 0.36 0.48 rg
+BT /F2 7.3 Tf 38 816.89 Td (AUDITOR\315A T\311CNICA PROFUNDA Y TRAZABILIDAD DE DATASETS \227 PROYECTO DACF \(CARDIOFETAL AI\)) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+38 776.12 93.47 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 42.5 783.49 Td (Dataset / Archivo) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+131.47 776.12 109.05 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 135.97 783.49 Td (Ruta y Volumen Real) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+240.52 776.12 166.17 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 245.02 783.49 Td (Estructura T\351cnica de Se\361ales / Columnas) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+406.69 776.12 150.59 17.77 re B
+1 1 1 rg
+BT /F2 7.4 Tf 411.19 783.49 Td (Estado y Rol Real en el Proyecto) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 719.28 93.47 56.84 re B
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 765.72 Td (3. CinC 2013 Set-B) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 755.95 Td (\(Challenge 2013\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 719.28 109.05 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 765.72 Td (DACF/data/cinc2013_real/se) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 755.95 Td (t-b/) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 746.19 Td (198 archivos \(99 .dat + 99) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 736.42 Td (.hea: b01..b99; falta b100\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 719.28 166.17 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 765.72 Td (Registros b01 a b99 \(4 canales abd., 1000 Hz,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 755.95 Td (60.0 s\). Conjunto de prueba ciego del) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 746.19 Td (Challenge 2013: 0 archivos .fqrs p\372blicos y 0) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 736.42 Td (etiquetas cl\355nicas.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+406.69 719.28 150.59 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 765.72 Td (PROBLEM\301TICO \227 Uso Circular. No) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 755.95 Td (entra al CSV ni al entrenamiento. Usado) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 746.19 Td (en procesar_set_b.py con) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 736.42 Td (pseudo-etiquetas circulares y en demos) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 726.65 Td (de app.py.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 672.21 93.47 47.07 re B
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 708.88 Td (4. FECGSYNDB y) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 699.11 Td (ADFECGDB) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 672.21 109.05 47.07 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 708.88 Td (DACF/data/fecgsyndb/ \(0) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 699.11 Td (arch.\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 689.35 Td (DACF/data/adfecgdb_real/ \(0) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 679.58 Td (arch.\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 672.21 166.17 47.07 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 708.88 Td (FECGSYNDB: simulador de 34 canales a 250) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 699.11 Td (Hz \(el c\363digo extrae la cruz [3,12,15,27] y) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 689.35 Td (remuestrea a 1000 Hz\). ADFECGDB: sin) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 679.58 Td (c\363digo cargador.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+406.69 672.21 150.59 47.07 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 708.88 Td (INACTIVO / LEGADO. Carpetas vac\355as) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 699.11 Td (en disco. El script legado) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 689.35 Td (build_dataset_full.py etiqueta mal) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 679.58 Td (FECGSYNDB \(todo != c0 como arritmia\).) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 615.37 93.47 56.84 re B
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 661.81 Td (5. CSV Maestro) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 652.04 Td (dataset_features.csv) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 615.37 109.05 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 661.81 Td (DACF/data/dataset_features.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 652.04 Td (csv) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 642.27 Td (578 filas x 37 columnas) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 615.37 166.17 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 661.81 Td (525 filas NIFEA_DB \(299 Target=1, 226) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 652.04 Td (Target=0; 24 pac.\) + 53 filas CinC_2013) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 642.27 Td (\(Target=0, SQI>=0.65\). 33 descriptores +) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 632.51 Td (SQI, Registro, Dataset, Target. Cero NaN,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 622.74 Td (cero _aug.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+406.69 615.37 150.59 56.84 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 661.81 Td (ACTIVO \227 Producci\363n. Fuente oficial) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 652.04 Td (consumida por model_trainer.py y por los) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 642.27 Td (scripts de an\341lisis estad\355stico.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 568.3 93.47 47.07 re B
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 604.97 Td (6. CSV de Particiones) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 595.2 Td (dataset_features_split) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.4 Tf 42.5 585.43 Td (s.csv) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 568.3 109.05 47.07 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 604.97 Td (DACF/data/dataset_features) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 595.2 Td (_splits.csv) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 135.97 585.43 Td (1,200 filas x 18 columnas) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 568.3 166.17 47.07 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 604.97 Td (14 variables antiguas + columna Split) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 595.2 Td (\(Train=840, Validation=180, Test=180\).) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 585.43 Td (Mezcla clones _aug, registros enteros con) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 245.02 575.67 Td (subventanas y pulso materno \(~77 bpm\).) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+406.69 568.3 150.59 47.07 re B
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 604.97 Td (HU\311RFANO PELIGROSO. Ignorado por) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 595.2 Td (model_trainer.py, pero permanece en) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 585.43 Td (data/ con fuga masiva de los 24) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.4 Tf 411.19 575.67 Td (pacientes en los 3 splits.) Tj ET
+0.11 0.24 0.42 rg
+BT /F2 9.8 Tf 38 547.8 Td (2.1 Verificaci\363n Criptogr\341fica MD5 en NIFEA DB y Topolog\355a Multicanal) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 533.4 Td (El c\341lculo directo del hash MD5 sobre los 26 binarios .dat de DACF/data/nifeadb/ confirm\363 dos duplicidades bit a bit en el) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 521.12 Td (repositorio oficial de PhysioNet: \(1\) ARR_02.dat y NR_13.dat poseen el hash id\351ntico) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 508.83 Td (CAE5C8115A5B5B5A124AADDBE3F49DD0 \(604,024 muestras, 10.07 min, etiquetas opuestas de arritmia vs sano\), y \(2\)) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 496.55 Td (NR_07.dat y NR_14.dat poseen el hash id\351ntico C38BE00D62F120AA65B1995574FDE554 \(610,036 muestras, 10.17 min\). Su) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 484.27 Td (exclusi\363n en build_dataset.py, model_trainer.py y app.py es rigurosa e indispensable, dejando 24 pacientes \372nicos reales \(12) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 471.99 Td (ARR vs 12 NR\). Se verific\363 adem\341s que ARR_06 \(32.05 min\), ARR_07 \(10.31 min\), ARR_08 \(22.03 min\) y ARR_09 \(11.10 min\)) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 459.71 Td (est\341n grabados a 500 Hz \(correctamente remuestreados a 1000 Hz con filtro FIR polif\341sico Kaiser en data_loader.py\), y que) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 447.42 Td (todos tienen 6 canales ['ECG', 'Abdomen_1'..'Abdomen_5'] salvo ARR_10 que cuenta con 5 canales ['ECG',) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 435.14 Td ('Abdomen_1'..'Abdomen_4'].) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 410.76 Td (3. Mapa Proceso por Proceso: Qu\351 Dataset se Usa, Por Qu\351 y C\363mo) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 406.26 m 557.28 406.26 l S
+0.97 0.98 0.99 rg
+0.78 0.83 0.88 RG
+0.7 w
+38 231.76 519.28 166 re B
+0.86 0.92 1 rg
+0.11 0.31 0.68 RG
+1 w
+46 347.76 116 40 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 66.28 375.76 Td (NIFEA DB \(26 arch.\)) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 56.83 364.76 Td (24 Pac. \372nicos \(12 ARR/12 NR\)) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 66.27 354.76 Td (Tor\341cico 'ECG' + 4/5 Abd) Tj ET
+0.88 0.95 0.99 rg
+0.02 0.52 0.78 RG
+1 w
+46 296.76 116 40 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 66.72 324.76 Td (CinC 2013 Set-A \(75\)) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 62.34 313.76 Td (a01..a75 + 75 .fqrs expertos) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 62.9 303.76 Td (4 Abd \267 60s \267 Sin etiq. ARR) Tj ET
+1 0.94 0.94 rg
+0.86 0.15 0.15 RG
+1 w
+46 245.76 116 40 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 66.72 273.76 Td (CinC 2013 Set-B \(99\)) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 73.18 262.76 Td (b01..b99 \(falta b100\)) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 67.71 252.76 Td (Sin .fqrs \267 Sin etiq. ARR) Tj ET
+1 1 1 rg
+0.2 0.26 0.34 RG
+1 w
+176 341.76 124 46 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 208.98 375.76 Td (build_dataset.py) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 195.86 364.76 Td (NIFEA 60s/30s -> 525 filas) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 194.17 354.76 Td (CinC-A SQI>=0.65 -> 53 filas) Tj ET
+0.91 0.99 0.95 rg
+0.02 0.58 0.4 RG
+1 w
+176 293.76 124 38 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 198.68 319.76 Td (Benchmark DSP fQRS) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 205.87 308.76 Td (75 reg. Set-A vs .fqrs) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 206.17 298.76 Td (Mediana F1 = 96.95%) Tj ET
+1 0.97 0.9 rg
+0.85 0.47 0.02 RG
+1 w
+176 245.76 124 40 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 205.6 273.76 Td (procesar_set_b.py) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 195.96 262.76 Td (Reglas sobre picos sin SQI) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 204.95 252.76 Td (\241Circular! 92/95 = ARR) Tj ET
+0.93 0.96 1 rg
+0.12 0.25 0.69 RG
+1 w
+314 335.76 122 52 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 345.83 375.76 Td (model_trainer.py) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 333.02 364.76 Td (Train: SOLO NIFEA \(525v\)) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 330.15 354.76 Td (OOF: SGKF\(5F\) y LOPO\(24F\)) Tj ET
+0.94 0.98 1 rg
+0.02 0.52 0.78 RG
+1 w
+314 287.76 122 38 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 337.55 313.76 Td (Test Ext. CinC Set-A) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 328.44 302.76 Td (36 reg. \(SQI>=0.80\): 86.1% TN) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 336.47 292.76 Td (\241Cambia regla a [125,160]!) Tj ET
+1 0.94 0.94 rg
+0.86 0.15 0.15 RG
+1 w
+314 243.76 122 36 re B
+0.07 0.12 0.22 rg
+BT /F2 7.3 Tf 339.36 267.76 Td (visualizar_caract.py) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.6 Tf 333.44 256.76 Td (Mezcla CSV \267 Toma N=100) Tj ET
+0.2 0.26 0.34 rg
+BT /F1 6.5 Tf 335.59 246.76 Td (Grupo Bradicardia = 0 filas) Tj ET
+0.08 0.13 0.24 rg
+0.22 0.74 0.97 RG
+1 w
+450 275.76 99 90 re B
+0.45 0.84 0.99 rg
+BT /F2 7.3 Tf 469.95 353.76 Td (app.py \(UI Web\)) Tj ET
+0.92 0.95 0.99 rg
+BT /F1 6.6 Tf 471.85 342.76 Td (Carga .pkl Full-Fit) Tj ET
+0.92 0.95 0.99 rg
+BT /F1 6.5 Tf 468.04 332.76 Td (NIFEA: trunca a 60s) Tj ET
+0.98 0.72 0.72 rg
+BT /F1 6.6 Tf 468.03 299.76 Td (In-sample \267 Sin P75) Tj ET
+0.98 0.72 0.72 rg
+BT /F1 6.6 Tf 467.14 287.76 Td (SHAP: solo RF \(25%\)) Tj ET
+0.2 0.26 0.34 RG
+0.2 0.26 0.34 rg
+1.2 w
+162 367.76 m 171 367.76 l S
+176 367.76 m 170.5 370.76 l 170.5 364.76 l h f
+0.2 0.26 0.34 RG
+0.2 0.26 0.34 rg
+1.2 w
+162 325.76 m 171 325.76 l S
+176 325.76 m 170.5 328.76 l 170.5 322.76 l h f
+0.02 0.58 0.4 RG
+0.02 0.58 0.4 rg
+1.2 w
+162 309.76 m 171 309.76 l S
+176 309.76 m 170.5 312.76 l 170.5 306.76 l h f
+0.85 0.47 0.02 RG
+0.85 0.47 0.02 rg
+1.2 w
+162 265.76 m 171 265.76 l S
+176 265.76 m 170.5 268.76 l 170.5 262.76 l h f
+0.12 0.25 0.69 RG
+0.12 0.25 0.69 rg
+1.2 w
+300 365.76 m 309 365.76 l S
+314 365.76 m 308.5 368.76 l 308.5 362.76 l h f
+0.02 0.52 0.78 RG
+0.02 0.52 0.78 rg
+1.2 w
+300 349.76 m 309 349.76 l S
+314 349.76 m 308.5 352.76 l 308.5 346.76 l h f
+0.08 0.13 0.24 RG
+0.08 0.13 0.24 rg
+1.2 w
+436 347.76 m 445 347.76 l S
+450 347.76 m 444.5 350.76 l 444.5 344.76 l h f
+0.32 0.39 0.48 rg
+BT /F3 7.6 Tf 120.1 221.76 Td (Figura 1. Linaje real de se\361ales, CSVs, validaci\363n y despliegue auditado en el c\363digo fuente de DACF.) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+38 196.12 93.47 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 42.5 203.46 Td (Proceso del Proyecto) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+131.47 196.12 88.28 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 135.97 203.46 Td (Script / M\363dulo) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+219.75 196.12 140.21 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 224.25 203.46 Td (Dataset Usado y Justificaci\363n) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+359.95 196.12 197.33 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 364.45 203.46 Td (C\363mo se Manejan Exactamente los Datos) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 120.67 93.47 75.45 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 185.82 Td (P1. Preprocesamiento y) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 176.19 Td (Benchmark DSP fQRS) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 120.67 88.28 75.45 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 185.82 Td (preprocessing.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 176.19 Td (fqrs_detector.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 166.55 Td (visualizar_preproc.py) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 120.67 140.21 75.45 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 185.82 Td (CinC 2013 Set-A \(75 reg. a01..a75\). Se) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 176.19 Td (usa porque NIFEA DB no posee) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 166.55 Td (anotaciones .fqrs, mientras Set-A tiene) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 156.92 Td (~10,500 picos R fetales anotados por) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 147.28 Td (cardi\363logos.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 120.67 197.33 75.45 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 185.82 Td (Imputa NaNs \(<=200 ms lineal, >200 ms mediana\),) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 176.19 Td (elimina deriva por doble mediana diezmada a 100 Hz,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 166.55 Td (filtra 3-45 Hz + Notch 50/60 Hz. Detecta mQRS \(6-25) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 156.92 Td (Hz\), resta plantilla materna TS-SVD \(-200 a +400 ms) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 147.28 Td (con ventana Tukey\), ejecuta FastICA \(8-40 Hz\) y elige) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 137.64 Td (entre 8 candidatos maximizando bSQI y rechazando) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 128.01 Td (ritmo materno.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 54.86 93.47 65.82 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 110.37 Td (P2. Construcci\363n del) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 100.74 Td (Dataset Maestro CSV) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 54.86 88.28 65.82 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 110.37 Td (src/build_dataset.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 100.74 Td (\(generar_superdataset.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 91.1 Td (py delega aqu\355\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 54.86 140.21 65.82 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 110.37 Td (NIFEA DB \(24 pac. \372nicos\) + CinC) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 100.74 Td (2013 Set-A \(53/75 reg.\). NIFEA aporta) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 91.1 Td (las dos clases cl\355nicas reales; CinC-A) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 81.46 Td (aporta controles externos de 4 canales.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 54.86 197.33 65.82 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 110.37 Td (En NIFEA separa 'ECG' como thoracic_ref y corta) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 100.74 Td (ventanas homog\351neas de 60 s con paso de 30 s) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 91.1 Td (\(solapamiento 50%\), exigiendo >=25 latidos v\341lidos \(525) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 81.46 Td (filas\). En CinC-A procesa la ventana \372nica de 60 s sin) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 71.83 Td (thoracic_ref y guarda solo las que logran SQI >= 0.65) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 62.19 Td (asign\341ndoles Target=0 \(53 filas\).) Tj ET
+0.8 0.84 0.89 RG
+0.5 w
+38 30 m 557.28 30 l S
+0.4 0.46 0.54 rg
+BT /F1 7.2 Tf 38 20 Td (Informe de Auditor\355a T\351cnica Integral \227 Proyecto DACF \(Detecci\363n No Invasiva de Arritmias Fetales\)) Tj ET
+0.2 0.28 0.4 rg
+BT /F2 7.4 Tf 509.03 20 Td (P\341gina 2 de 6) Tj ET
+
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 14990 >>
+stream
+0.78 0.83 0.88 RG
+0.6 w
+38 811.89 m 557.28 811.89 l S
+0.28 0.36 0.48 rg
+BT /F2 7.3 Tf 38 816.89 Td (AUDITOR\315A T\311CNICA PROFUNDA Y TRAZABILIDAD DE DATASETS \227 PROYECTO DACF \(CARDIOFETAL AI\)) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+38 776.25 93.47 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 42.5 783.59 Td (Proceso del Proyecto) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+131.47 776.25 88.28 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 135.97 783.59 Td (Script / M\363dulo) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+219.75 776.25 140.21 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 224.25 783.59 Td (Dataset Usado y Justificaci\363n) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+359.95 776.25 197.33 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 364.45 783.59 Td (C\363mo se Manejan Exactamente los Datos) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 700.8 93.47 75.45 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 765.95 Td (P3. Tacograma RR y 33) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 756.32 Td (Biomarcadores) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 700.8 88.28 75.45 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 765.95 Td (src/feature_extraction.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 756.32 Td (py) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 700.8 140.21 75.45 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 765.95 Td (Opera sobre el vector de picos fQRS) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 756.32 Td (proveniente de cualquier ventana en) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 746.68 Td (P2, P6 o P7.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 700.8 197.33 75.45 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 765.95 Td (Acota RR en [210, 1050] ms y aplica 3 reglas: \(1\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 756.32 Td (fusiona falsos picos dobles inter-latido, \(2\) divide) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 746.68 Td (latidos perdidos ~2x mediana sin prematuridad previa,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 737.05 Td (\(3\) protege pares ect\363picos \(prematuro + pausa) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 727.41 Td (compensatoria\). Calcula 33 m\351tricas temporales, forma,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 717.77 Td (energ\355a, ectopia, Welch \(nfft>=1024\), STFT y no) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 708.14 Td (lineales.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 634.99 93.47 65.82 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 690.5 Td (P4. Caracterizaci\363n) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 680.87 Td (Estad\355stica y Gr\341fica) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 634.99 88.28 65.82 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 690.5 Td (visualizar_caracterizac) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 680.87 Td (ion.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 671.23 Td (src/prueba.py) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 634.99 140.21 65.82 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 690.5 Td (dataset_features.csv completo \(mezcla) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 680.87 Td (NIFEA_DB y CinC_2013 sin filtrar) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 671.23 Td (Dataset\).) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 634.99 197.33 65.82 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 690.5 Td (MANEJO DEFECTUOSO: Descarta 478 de 578 filas) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 680.87 Td (mediante .sample\(n=100\), mezcla controles CinC con) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 671.23 Td (NIFEA, excluye los 6 biomarcadores de ectopia y) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 661.59 Td (divide Target=1 con BPM_mean < 115, dejando 0) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 651.96 Td (muestras de Bradicardia y rotulando toda extras\355stole) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 642.32 Td (normoc\341rdica como Taquicardia.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 549.9 93.47 85.09 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 624.69 Td (P5. Entrenamiento y) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 615.05 Td (Validaci\363n OOF ML) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 549.9 88.28 85.09 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 624.69 Td (src/model_trainer.py) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 549.9 140.21 85.09 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 624.69 Td (Exclusivamente NIFEA DB \(525) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 615.05 Td (ventanas de 24 pacientes\). Se excluye) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 605.41 Td (CinC_2013 para no introducir sesgo de) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 595.78 Td (adquisici\363n en una sola clase.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 549.9 197.33 85.09 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 624.69 Td (Filtra Dataset=='NIFEA_DB', recalcula) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 615.05 Td (Bradytachy_Score \([130, 158] sobre BPM_mean\), toma) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 605.41 Td (26 features, ajusta RobustScaler dentro de cada pliegue) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 595.78 Td (\(SGKF 5-Fold y LOPO 24-Fold\), entrena) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 586.14 Td (VotingClassifier \(RF+ET+GB+LR\) con pesos por) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 576.51 Td (paciente x SQI^1.5, agrega por paciente) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 566.87 Td (\(0.65*Media_w + 0.35*P75, umbral 0.48\) y exporta) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 557.23 Td (modelo Full-Fit.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 503.35 93.47 46.54 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 539.6 Td (P6. Testing Externo de) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 529.96 Td (Especificidad) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 503.35 88.28 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 539.6 Td (src/model_trainer.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 529.96 Td (\(l\355neas 284-299\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 503.35 140.21 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 539.6 Td (CinC 2013 Set-A con SQI >= 0.80 \(36) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 529.96 Td (de 75 registros\). Mide tasa de falsas) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 520.33 Td (alarmas fuera de muestra.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 503.35 197.33 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 539.6 Td (Sobreescribe ad-hoc Bradytachy_Score con banda [125,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 529.96 Td (160] \(afectando 9/36 controles\), escala con scaler_final) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 520.33 Td (y eval\372a con umbral 0.48 \(TN = 31/36 = 86.11%, FP =) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 510.69 Td (5/36 = 13.89%\).) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 456.81 93.47 46.54 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 493.05 Td (P7. Evaluaci\363n sobre) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 483.42 Td (CinC Set-B) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 456.81 88.28 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 493.05 Td (src/procesar_set_b.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 483.42 Td (SET_B_ETIQUETAS_) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 473.78 Td (CLINICAS.md) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 456.81 140.21 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 493.05 Td (CinC 2013 Set-B \(b01..b99\). Utilizado) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 483.42 Td (intentando simular una validaci\363n) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 473.78 Td (cl\355nica externa.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 456.81 197.33 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 493.05 Td (MANEJO INV\301LIDO: Acepta trazos con >=12 picos) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 483.42 Td (sin filtro SQI e inventa la 'verdad m\351dica' aplicando) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 473.78 Td (umbrales fijos sobre los mismos picos ruidosos \(92/95) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 464.15 Td (etiquetados como arritmia en el reporte vigente\).) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 400.63 93.47 56.18 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 446.51 Td (P8. Inferencia y) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 436.87 Td (Aplicaci\363n Streamlit) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+131.47 400.63 88.28 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 446.51 Td (pipeline_inference.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 135.97 436.87 Td (DACF/app.py) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+219.75 400.63 140.21 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 446.51 Td (NIFEA DB \(24\), CinC Set-A \(75\), CinC) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 436.87 Td (Set-B \(99\) y carga de archivos) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 224.25 427.24 Td (\(.dat/.hea/.csv\).) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+359.95 400.63 197.33 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 446.51 Td (MANEJO INCONSISTENTE: pipeline_inference.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 436.87 Td (agrega ventanas de 60 s si T >= 90 s, pero app.py NO lo) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 427.24 Td (usa: trunca NIFEA DB al primer minuto \(sampto\),) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 417.6 Td (predice una sola ventana in-sample y calcula SHAP solo) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 364.45 407.97 Td (sobre RandomForest \(25% del ensamble\).) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 375.63 Td (4. \277Qu\351 Datos Ve Exactamente el Modelo de Entrenamiento?) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 371.13 m 557.28 371.13 l S
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 353.73 Td (La inspecci\363n directa de src/model_trainer.py y de los cuatro binarios en DACF/models/ \(feature_names.pkl con 26 nombres) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 341.45 Td (exactos, scaler_fhrv.pkl [RobustScaler], decision_threshold.pkl [0.48] y detector_arritmias_fetal.pkl [VotingClassifier]\)) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 329.17 Td (determina con total transparencia qu\351 entra y qu\351 no entra al modelo:) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 313.08 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 313.08 Td (1. Muestra exacta de entrenamiento \(525 ventanas / 24 pacientes\):) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 332.01 313.08 Td (El modelo entrena exclusivamente con las 525 filas donde) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 301.25 Td (Dataset == 'NIFEA_DB' \(299 ventanas de clase 1 provenientes de ARR_01..ARR_12 y 226 ventanas de clase 0 provenientes) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 289.42 Td (de NR_01..NR_12\). Las 53 filas de CinC_2013 y los 99 archivos de Set-B jam\341s son vistos durante el ajuste del modelo ni del) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 277.59 Td (escalador.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 263.26 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 263.26 Td (2. Las 26 caracter\355sticas que alimentan al VotingClassifier:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 303.46 263.26 Td (Temporales \(8\): SDNN, RR_variance, RR_min, RR_max, RR_range,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 251.42 Td (RMSSD, pNN50, pNN20. Forma y energ\355a \(4\): RR_skewness, RR_kurtosis, Signal_Energy, Signal_Power. Ectopia y ritmo) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 239.59 Td (cl\355nico \(6\): Ectopic_Beat_Ratio, Prematurity_Index, Compensatory_Pause_Ratio, CV_RR_Robust, nRMSSD,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 227.76 Td (Bradytachy_Score. Espectrales Welch \(2\): LF, HF. Tiempo-frecuencia STFT \(4\): STFT_Power_Mean, STFT_Power_Var,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 215.93 Td (STFT_LF_HF_Mean, STFT_Spectral_Entropy. No lineales \(2\): SD2, SampEn.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 201.6 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 201.6 Td (3. Las 8 columnas del CSV excluidas de la matriz X:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 271.75 201.6 Td (BPM_mean \(reemplazada por Bradytachy_Score para evitar sobreajuste) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 189.76 Td (basal entre cohortes\), VLF \(ventana de 60 s insuficiente para <0.04 Hz\), SD1 y SD1_SD2_ratio \(colinealidad matem\341tica) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 177.93 Td (exacta con RMSSD\), LF_HF_ratio, DFA_alpha1, Num_Latidos_Validos \(correctamente excluida para evitar fuga de metadato\)) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 166.1 Td (y SQI \(empleada en sample_weight y agregaci\363n por paciente, no como columna predictora\).) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 151.77 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 151.77 Td (4. Distribuci\363n por paciente y colisi\363n matem\341tica en los pesos:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 319.07 151.77 Td (La cantidad de ventanas por feto oscila entre 13 \(NR_12, 7.35) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 139.94 Td (min\) y 63 \(ARR_06, 32.05 min; ARR_08 aporta 43; 17 pacientes aportan 19\). La funci\363n _calcular_pesos_clinicos\(\) iguala el) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 128.1 Td (peso acumulado de cada individuo \(1/24 del total, ponderado internamente por SQI^1.5\). No obstante, RandomForest,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 116.27 Td (ExtraTrees y LogisticRegression declaran simult\341neamente class_weight='balanced', lo cual multiplica otra vez por la raz\363n) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 104.44 Td (inversa de filas \(299/226 = 1.323x a favor de NR\), rompiendo la paridad 1:1 entre pacientes sanos y enfermos.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 90.11 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 90.11 Td (5. Modelo Full-Fit exportado a producci\363n:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 230.82 90.11 Td (Tras imprimir las m\351tricas Out-Of-Fold, model_trainer.py \(l\355neas 277-281\) entrena) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 78.28 Td (modelo_final y scaler_final sobre las 525 ventanas completas \(los 24 pacientes\). En consecuencia, cuando se eval\372a cualquier) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 66.44 Td (registro de NIFEA DB en app.py o en scripts de prueba cargando detector_arritmias_fetal.pkl, el modelo est\341 evaluando) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 54.61 Td (pacientes que ya vio durante su entrenamiento.) Tj ET
+0.8 0.84 0.89 RG
+0.5 w
+38 30 m 557.28 30 l S
+0.4 0.46 0.54 rg
+BT /F1 7.2 Tf 38 20 Td (Informe de Auditor\355a T\351cnica Integral \227 Proyecto DACF \(Detecci\363n No Invasiva de Arritmias Fetales\)) Tj ET
+0.2 0.28 0.4 rg
+BT /F2 7.4 Tf 509.03 20 Td (P\341gina 3 de 6) Tj ET
+
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 14173 >>
+stream
+0.78 0.83 0.88 RG
+0.6 w
+38 811.89 m 557.28 811.89 l S
+0.28 0.36 0.48 rg
+BT /F2 7.3 Tf 38 816.89 Td (AUDITOR\315A T\311CNICA PROFUNDA Y TRAZABILIDAD DE DATASETS \227 PROYECTO DACF \(CARDIOFETAL AI\)) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 776.89 Td (5. Reparto de Datos en Entrenamiento, Validaci\363n y Prueba) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 772.39 m 557.28 772.39 l S
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 754.99 Td (Se auditaron todos los mecanismos de partici\363n presentes en el c\363digo y en los archivos de datos. En el repositorio coexisten) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 742.71 Td (el r\351gimen activo de validaci\363n cruzada por grupos \(en model_trainer.py\) y un archivo est\341tico legado) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 730.43 Td (\(dataset_features_splits.csv\):) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+38 705.41 98.66 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 42.5 712.74 Td (Esquema / Archivo) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+136.66 705.41 103.86 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 141.16 712.74 Td (Entrenamiento \(Train\)) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+240.52 705.41 103.86 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 245.02 712.74 Td (Validaci\363n \(Validation\)) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+344.38 705.41 98.66 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 348.88 712.74 Td (Prueba \(Test\)) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+443.04 705.41 114.24 17.64 re B
+1 1 1 rg
+BT /F2 7.3 Tf 447.54 712.74 Td (Diagn\363stico Metodol\363gico) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 649.23 98.66 56.18 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 695.11 Td (1. SGKF 5-Fold) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 685.47 Td (\(model_trainer.py\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 649.23 103.86 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 695.11 Td (~80% por pliegue) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 685.47 Td (\(19-20 pacientes NIFEA,) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 675.84 Td (~420 ventanas\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 649.23 103.86 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 695.11 Td (~20% Out-Of-Fold) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 685.47 Td (\(4-5 pacientes NIFEA no) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 675.84 Td (vistos, ~105 vent.\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+344.38 649.23 98.66 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 695.11 Td (Sin conjunto Test) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 685.47 Td (separado de arritmias.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+443.04 649.23 114.24 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 695.11 Td (Cero fuga de paciente entre) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 685.47 Td (Train y Val. Pero) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 675.84 Td (hiperpar\341metros y umbral 0.48) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 666.2 Td (se calibraron mirando este) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 656.56 Td (mismo OOF.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 602.68 98.66 46.54 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 638.93 Td (2. LOPO 24-Fold) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 629.29 Td (\(model_trainer.py\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 602.68 103.86 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 638.93 Td (95.8% por pliegue) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 629.29 Td (\(23 pacientes NIFEA, ~506) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 619.66 Td (ventanas\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 602.68 103.86 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 638.93 Td (4.2% Out-Of-Fold) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 629.29 Td (\(1 paciente NIFEA dejado) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 619.66 Td (fuera por turno\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+344.38 602.68 98.66 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 638.93 Td (Sin conjunto Test) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 629.29 Td (separado de arritmias.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+443.04 602.68 114.24 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 638.93 Td (Protocolo id\363neo para N=24) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 629.29 Td (peque\361a, aunque requiere) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 619.66 Td (Nested CV interno para fijar) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 610.02 Td (umbral sin sesgo optimista.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 546.5 98.66 56.18 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 592.38 Td (3. Producci\363n Full-Fit) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 582.75 Td (\(.pkl + Test Externo\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 546.5 103.86 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 592.38 Td (100% de NIFEA DB) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 582.75 Td (\(24 pacientes, 525 ventanas) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 573.11 Td (completas\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 546.5 103.86 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 592.38 Td (Ninguna \(aplica umbral fijo) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 582.75 Td (0.48\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+344.38 546.5 98.66 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 592.38 Td (36 controles sanos de) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 582.75 Td (CinC 2013 Set-A \(SQI >=) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 573.11 Td (0.80\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+443.04 546.5 114.24 56.18 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 592.38 Td (Mide solo especificidad) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 582.75 Td (externa en sanos \(31/36 =) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 573.11 Td (86.11%\). No mide sensibilidad) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 563.48 Td (externa en arritmias y altera) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 553.84 Td (Bradytachy_Score.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 499.96 98.66 46.54 re B
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 536.2 Td (4. CSV Hu\351rfano) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 526.57 Td (dataset_features_splits.) Tj ET
+0.12 0.16 0.23 rg
+BT /F2 7.3 Tf 42.5 516.93 Td (csv) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 499.96 103.86 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 536.2 Td (840 filas \(70.0%\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 526.57 Td (\(488 ARR + 352 NR;) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 141.16 516.93 Td (contiene los 24 pac.\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+240.52 499.96 103.86 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 536.2 Td (180 filas \(15.0%\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 526.57 Td (\(105 ARR + 75 NR; contiene) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 245.02 516.93 Td (22 de 24 pac.\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+344.38 499.96 98.66 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 536.2 Td (180 filas \(15.0%\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 526.57 Td (\(105 ARR + 75 NR;) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 348.88 516.93 Td (contiene 23 de 24 pac.\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+443.04 499.96 114.24 46.54 re B
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 536.2 Td (FUGA MASIVA DE DATOS:) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 526.57 Td (Split aleatorio por fila con) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 516.93 Td (clones _aug. El mismo paciente) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.3 Tf 447.54 507.3 Td (aparece en Train, Val y Test.) Tj ET
+1 0.98 0.92 rg
+0.84 0.88 0.92 RG
+0.5 w
+38 393.4 519.28 98.56 re B
+0.85 0.47 0.02 rg
+0.6 w
+38 393.4 3.8 98.56 re f
+0.06 0.09 0.16 rg
+BT /F2 9 Tf 50 476.46 Td (Vac\355o Cr\355tico en la Partici\363n: Validaci\363n Usada como Test y Archivo _splits.csv Contaminado) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 462.76 Td (Con solo 24 pacientes cl\355nicos reales \(12 ARR y 12 NR\), prescindir de un split est\341tico 70/15/15 a favor de LOPO y SGKF es) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 451.2 Td (estad\355sticamente razonable porque un 15% est\341tico dejar\355a apenas 3-4 pacientes de prueba. Sin embargo, al no existir) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 439.64 Td (validaci\363n cruzada anidada \(Nested CV\) ni una segunda base cl\355nica externa con arritmias, decisiones como la lista de 26) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 428.08 Td (variables, los pesos [1.2, 0.8, 1.8, 1.0], la f\363rmula 0.65*Media + 0.35*P75, la banda [130, 158] y el umbral 0.48 se optimizaron) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 416.52 Td (directamente sobre los resultados OOF de los mismos 24 pacientes. Adicionalmente, dataset_features_splits.csv debe retirarse) Tj ET
+0.15 0.19 0.26 rg
+BT /F1 8.5 Tf 50 404.96 Td (de data/ para evitar que cualquier usuario o auditor tome ese split 70/15/15 con fuga de pacientes como v\341lido.) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 368.4 Td (6. Manejo Exacto de CinC Challenge 2013: Set-A y Set-B) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 363.9 m 557.28 363.9 l S
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 346.5 Td (El dataset PhysioNet / Computing in Cardiology Challenge 2013 re\372ne grabaciones abdominales de 1 minuto \(4 canales a 1000) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 334.22 Td (Hz, sin referencia tor\341cica materna\) dise\361adas para evaluar algoritmos de detecci\363n de complejos fQRS e intervalo QT fetal.) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.9 Tf 38 321.94 Td (Dato esencial de dominio: PhysioNet NO provee diagn\363sticos cl\355nicos de 'Arritmia vs Sano' ni en Set-A ni en Set-B.) Tj ET
+0.11 0.24 0.42 rg
+BT /F2 9.8 Tf 38 302.05 Td (6.1 C\363mo se Manej\363 Exactamente Set-A \(a01 a a75 \227 75 Registros con .fqrs\)) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 287.85 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 287.85 Td (Etapa 1 \227 Almacenamiento y Benchmark DSP de latidos \(75 / 75 registros\):) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 366.06 287.85 Td (En DACF/data/cinc2013_real/set-a/ residen los 75) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 276.02 Td (registros completos con sus anotaciones manuales de expertos \(.fqrs\). Aqu\355 Set-A cumple su prop\363sito nativo: validar la) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 264.19 Td (precisi\363n temporal \(+-50 ms\) del detector extraer_fqrs_optimo\(\), alcanzando mediana F1 = 96.95% y 0/75 capturas maternas.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 249.86 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 249.86 Td (Etapa 2 \227 Admisi\363n en dataset_features.csv \(53 / 75 retenidos; 22 excluidos\):) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 376.85 249.86 Td (En src/build_dataset.py \(l\355neas 124-136\), cada) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 238.03 Td (registro a01..a75 se procesa sin leer .fqrs. Se exige >=25 latidos v\341lidos y SQI >= 0.65, asignando por hip\363tesis Target = 0) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 226.19 Td (\(Sano\) a todos. Superan el filtro 53 registros y son descartados 22 \(a01, a02, a06, a07, a10, a11, a16, a18, a21, a27, a29, a38,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 214.36 Td (a52, a54, a60, a63, a64, a68, a71, a73, a74 y a75\). Parad\363jicamente, a01 \(usado como ejemplo principal con F1=97.59%\) obtiene) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 202.53 Td (SQI < 0.65 en el minuto completo y queda excluido del CSV.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 188.2 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 188.2 Td (Etapa 3 \227 Exclusi\363n de Train \(0 / 75\) y Test Externo con regla alterada \(36 / 75\):) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 388.87 188.2 Td (Ninguna fila de Set-A entra al entrenamiento) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 176.37 Td (en model_trainer.py. Al final del script \(l\355neas 286-299\), se filtran las filas de CinC_2013 exigiendo SQI >= 0.80, lo que deja) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 164.53 Td (solo 36 de los 75 registros \(48%\). Acto seguido, la l\355nea 289 modifica manualmente Bradytachy_Score cambiando los umbrales) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 152.7 Td (de entrenamiento [130, 158] por [125, 160]. Nuestra auditor\355a comprob\363 que 9 de esos 36 registros \(25%: a03, a05, a08, a13,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 140.87 Td (a14, a19, a22, a23 y a25\) tienen BPM_mean entre 125 y 130 bpm: gracias al cambio ad-hoc obtienen penalizaci\363n cero en el) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 129.04 Td (reporte \(31/36 TN = 86.11%\), pero al evaluarlos en app.py o pipeline_inference.py reciben penalizaci\363n positiva bajo [130, 158].) Tj ET
+0.11 0.24 0.42 rg
+BT /F2 9.8 Tf 38 110.91 Td (6.2 C\363mo se Manej\363 Exactamente Set-B \(b01 a b100 \227 99 en Disco, Sin .fqrs\)) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 96.71 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 96.71 Td (1. Bug off-by-one en descarga e interfaz \(falta b100\):) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 273.45 96.71 Td (Set-B consta oficialmente de 100 registros ciegos \(b01..b100\) sin archivos) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 84.87 Td (.fqrs p\372blicos. Tanto src/procesar_set_b.py \(l\355neas 24 y 206: max_records=99\) como app.py \(l\355nea 273: range\(1, 100\)\) omiten) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 73.04 Td (el registro 100, por lo que en disco solo existen 99 registros \(b01..b99\), contradiciendo el texto de) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 61.21 Td (SET_B_ETIQUETAS_CLINICAS.md que afirma evaluar '100 registros \(b01 a b100\)'.) Tj ET
+0.8 0.84 0.89 RG
+0.5 w
+38 30 m 557.28 30 l S
+0.4 0.46 0.54 rg
+BT /F1 7.2 Tf 38 20 Td (Informe de Auditor\355a T\351cnica Integral \227 Proyecto DACF \(Detecci\363n No Invasiva de Arritmias Fetales\)) Tj ET
+0.2 0.28 0.4 rg
+BT /F2 7.4 Tf 509.03 20 Td (P\341gina 4 de 6) Tj ET
+
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 18300 >>
+stream
+0.78 0.83 0.88 RG
+0.6 w
+38 811.89 m 557.28 811.89 l S
+0.28 0.36 0.48 rg
+BT /F2 7.3 Tf 38 816.89 Td (AUDITOR\315A T\311CNICA PROFUNDA Y TRAZABILIDAD DE DATASETS \227 PROYECTO DACF \(CARDIOFETAL AI\)) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 785.19 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 785.19 Td (2. Documento SET_B_ETIQUETAS_CLINICAS.md desactualizado:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 345.27 785.19 Td (El reporte en disco solo contiene 95 filas \(faltan b21,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 773.36 Td (b52, b54, b85 y b100\) y cita 'Umbral Cl\355nico de Decisi\363n: 0.500 con Calibraci\363n Isot\363nica', evidencia de que fue generado con) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 761.53 Td (el clasificador antiguo y jam\341s regenerado tras la actualizaci\363n al VotingClassifier con umbral 0.48.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 747.19 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 747.19 Td (3. Falacia de validaci\363n circular en procesar_set_b.py:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 281.25 747.19 Td (Set-B no entra a dataset_features.csv ni al entrenamiento. En) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 735.36 Td (procesar_set_b.py se procesan los registros sin ning\372n filtro SQI \(aceptando cualquiera con >=12 picos en 60 s\) y la funci\363n) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 723.53 Td (diagnosticar_reglas_cardiologicas\(\) autogenera la 'etiqueta cl\355nica verdadera' sobre las mismas m\351tricas ruidosas extra\355das) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 711.7 Td (\(BPM < 110 -> Bradicardia; SD1 > 50 ms o pNN50 > 45% -> Extras\355stoles\). Debido a capturas del pulso materno en trazos) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 699.87 Td (ruidosos \(ej. b04=88.5 bpm, b08=77.3 bpm, b15=77.3 bpm, b30=82.5 bpm\) y falsos picos por ruido EMG, el script declar\363 que 92) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 688.03 Td (de los 95 fetos \(96.8%!\) sufr\355an arritmia card\355aca frente a solo 3 sanos, midiendo luego un 69.5% de coincidencia con la IA. En) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 676.2 Td (obstetricia real la incidencia de arritmia fetal es 1%-2%; validar un modelo contra reglas aplicadas al mismo ruido del detector) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 664.37 Td (carece de validez cient\355fica.) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 641.74 Td (7. Matriz Consolidada de los 16 Problemas y Vac\355os Detectados) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 637.24 m 557.28 637.24 l S
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+38 611.23 36.35 17.5 re B
+1 1 1 rg
+BT /F2 7.2 Tf 42.5 618.54 Td (ID) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+74.35 611.23 62.31 17.5 re B
+1 1 1 rg
+BT /F2 7.2 Tf 78.85 618.54 Td (Severidad) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+136.66 611.23 124.63 17.5 re B
+1 1 1 rg
+BT /F2 7.2 Tf 141.16 618.54 Td (M\363dulo / Archivo) Tj ET
+0.11 0.23 0.37 rg
+0.11 0.23 0.37 RG
+0.5 w
+261.29 611.23 295.99 17.5 re B
+1 1 1 rg
+BT /F2 7.2 Tf 265.79 618.54 Td (Descripci\363n T\351cnica Exacta e Impacto) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 574.72 36.35 36.51 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 601.03 Td (H-01) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 574.72 62.31 36.51 re B
+0.75 0.1 0.1 rg
+BT /F2 7.2 Tf 78.85 601.03 Td (CR\315TICO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 574.72 124.63 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 601.03 Td (src/procesar_set_b.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 591.53 Td (SET_B_ETIQUETAS_CLINICA) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 582.03 Td (S.md) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 574.72 295.99 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 601.03 Td (Validaci\363n circular inv\341lida en Set-B: autogenera pseudo-etiquetas m\351dicas sobre) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 591.53 Td (picos sin filtro SQI \(96.8% etiquetados como arritmia por pulso materno/ruido\), omite) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 582.03 Td (b100 \(max_records=99\) y conserva reporte obsoleto \(umbral 0.500 isot\363nico\).) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 528.71 36.35 46.02 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 564.52 Td (H-02) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 528.71 62.31 46.02 re B
+0.75 0.1 0.1 rg
+BT /F2 7.2 Tf 78.85 564.52 Td (CR\315TICO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 528.71 124.63 46.02 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 564.52 Td (model_trainer.py \(L145, L289\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 555.02 Td (feature_extraction.py \(L251\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 528.71 295.99 46.02 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 564.52 Td (Triple discrepancia en Bradytachy_Score: inferencia usa mediana RR en [130, 158];) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 555.02 Td (entrenamiento reescribe CSV con BPM_mean en [130, 158]; y el test CinC Set-A relaja) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 545.51 Td (la banda a [125, 160] \(afectando 9/36 controles\). Adem\341s, la banda obst\351trica normal) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 536.01 Td (ACOG/FIGO es 110-160 bpm.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 482.69 36.35 46.02 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 518.51 Td (H-03) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 482.69 62.31 46.02 re B
+0.75 0.1 0.1 rg
+BT /F2 7.2 Tf 78.85 518.51 Td (CR\315TICO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 482.69 124.63 46.02 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 518.51 Td (DACF/app.py \(L194, L383-414\)) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 509 Td (vs pipeline_inference.py) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 482.69 295.99 46.02 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 518.51 Td (Inferencia truncada y desincronizada en la App Web: app.py no usa) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 509 Td (DiagnosticoArritmiaFetalPipeline, trunca NIFEA DB a los primeros 60 s \(perdiendo) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 499.5 Td (arritmias parox\355sticas posteriores y la agregaci\363n 0.65*Media+0.35*P75\) y en) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 489.99 Td (archivos largos subidos multiplica ~10x Signal_Energy al no ventanear a 60 s.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 446.18 36.35 36.51 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 472.49 Td (H-04) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 446.18 62.31 36.51 re B
+0.75 0.1 0.1 rg
+BT /F2 7.2 Tf 78.85 472.49 Td (CR\315TICO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 446.18 124.63 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 472.49 Td (data/dataset_features_splits.csv) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 446.18 295.99 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 472.49 Td (Archivo hu\351rfano con fuga masiva en disco: retiene 1,200 filas antiguas \(con clones) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 462.99 Td (_aug y captura materna\) repartidas 70/15/15 por fila aleatoria donde los 24 pacientes) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 453.48 Td (coexisten en Train, Validation y Test.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 400.16 36.35 46.02 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 435.98 Td (H-05) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 400.16 62.31 46.02 re B
+0.72 0.3 0.04 rg
+BT /F2 7.2 Tf 78.85 435.98 Td (ALTO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 400.16 124.63 46.02 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 435.98 Td (visualizar_caracterizacion.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 426.47 Td (src/prueba.py) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 400.16 295.99 46.02 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 435.98 Td (Cuatro fallos estad\355sticos: \(1\) MAX_MUESTRAS=100 descarta el 82.7% del CSV \(478) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 426.47 Td (filas\); \(2\) mezcla CinC_2013 y NIFEA_DB en Target=0; \(3\) el grupo Bradicardia) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 416.97 Td (\(BPM_mean < 115\) queda con 0 muestras y rotula toda extras\355stole como Taquicardia;) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 407.47 Td (\(4\) omite las 6 m\351tricas de ectopia y pseudorreplica p-valores.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 363.65 36.35 36.51 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 389.96 Td (H-06) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 363.65 62.31 36.51 re B
+0.72 0.3 0.04 rg
+BT /F2 7.2 Tf 78.85 389.96 Td (ALTO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 363.65 124.63 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 389.96 Td (src/model_trainer.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 380.46 Td (\(L228-281\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 363.65 295.99 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 389.96 Td (Falta de Nested CV e inferencia in-sample sobre NIFEA DB: umbral \(0.48\), pesos del) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 380.46 Td (voto y variables se ajustaron sobre el OOF de los 24 pacientes sin Test externo con) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 370.95 Td (arritmias; y el .pkl exportado es Full-Fit \(ya entren\363 con los 24 fetos de NIFEA\).) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 327.14 36.35 36.51 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 353.45 Td (H-07) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 327.14 62.31 36.51 re B
+0.72 0.3 0.04 rg
+BT /F2 7.2 Tf 78.85 353.45 Td (ALTO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 327.14 124.63 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 353.45 Td (DACF/app.py \(L478-483\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 327.14 295.99 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 353.45 Td (SHAP parcial e inconsistente: explica \372nicamente estimators_[0] \(RandomForest =) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 343.95 Td (25% del peso del ensamble\) ignorando GradientBoosting \(37.5%\), LogisticRegression) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 334.44 Td (\(20.8%\) y ExtraTrees \(16.7%\).) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 290.63 36.35 36.51 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 316.94 Td (H-08) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 290.63 62.31 36.51 re B
+0.72 0.3 0.04 rg
+BT /F2 7.2 Tf 78.85 316.94 Td (ALTO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 290.63 124.63 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 316.94 Td (src/model_trainer.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 307.43 Td (\(L82, L90, L103, L114\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 290.63 295.99 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 316.94 Td (Doble ponderaci\363n de clases: _calcular_pesos_clinicos iguala el peso por paciente \(12) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 307.43 Td (vs 12\), pero class_weight='balanced' en RF, ET y LR vuelve a multiplicar por 299/226) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 297.93 Td (\(+32.3% de sobrepeso a NR\).) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 254.11 36.35 36.51 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 280.43 Td (H-09) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 254.11 62.31 36.51 re B
+0.72 0.3 0.04 rg
+BT /F2 7.2 Tf 78.85 280.43 Td (ALTO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 254.11 124.63 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 280.43 Td (src/fqrs_detector.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 270.92 Td (\(L271-275, L316\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 254.11 295.99 36.51 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 280.43 Td (Sesgo anti-arritmia en SQI: penalizar saltos RR >18% dentro de) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 270.92 Td (calcular_sqi_senal_fetal hunde el SQI de se\361ales limpias con extras\355stoles reales \(ej.) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 261.42 Td (ARR_01 tiene SQI medio 0.28\), rest\341ndoles peso y disparando alertas falsas de ruido.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 227.11 36.35 27.01 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 243.91 Td (H-10) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 227.11 62.31 27.01 re B
+0.58 0.4 0.04 rg
+BT /F2 7.2 Tf 78.85 243.91 Td (MEDIO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 227.11 124.63 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 243.91 Td (src/model_trainer.py \(L107\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 227.11 295.99 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 243.91 Td (Probabilidades no calibradas post-ensamble: VotingClassifier no aplica calibraci\363n) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 234.41 Td (sigmoidea de Platt OOF pese a lo indicado en la documentaci\363n.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 200.1 36.35 27.01 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 216.91 Td (H-11) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 200.1 62.31 27.01 re B
+0.58 0.4 0.04 rg
+BT /F2 7.2 Tf 78.85 216.91 Td (MEDIO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 200.1 124.63 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 216.91 Td (DACF/app.py \(L399-426\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 200.1 295.99 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 216.91 Td (Guardia d\351bil ante ruido severo: con bSQI < 0.35 muestra advertencia pero emite) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 207.4 Td (igualmente diagn\363stico categ\363rico en vez de declarar 'Trazo No Concluyente'.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 173.09 36.35 27.01 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 189.9 Td (H-12) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 173.09 62.31 27.01 re B
+0.58 0.4 0.04 rg
+BT /F2 7.2 Tf 78.85 189.9 Td (MEDIO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 173.09 124.63 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 189.9 Td (visualizar_preprocesamiento.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 180.39 Td (\(L378, L550-660\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 173.09 295.99 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 189.9 Td (Desfase en script visualizador DSP: omite picos_maternos en aislar_componente_fecg) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 180.39 Td (y grafica Pan-Tompkins con constantes antiguas \(10-35 Hz, 70 ms, 3.0 s\).) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 146.08 36.35 27.01 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 162.89 Td (H-13) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 146.08 62.31 27.01 re B
+0.58 0.4 0.04 rg
+BT /F2 7.2 Tf 78.85 162.89 Td (MEDIO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 146.08 124.63 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 162.89 Td (src/build_dataset_full.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 153.39 Td (\(L65, L75\)) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 146.08 295.99 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 162.89 Td (Etiquetado err\363neo de FECGSYNDB: asigna Target=1 a todo != c0 \(mezclando) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 153.39 Td (contracciones c1 y gemelos c4 con arritmias c3\) y no excluye NR_13/NR_14.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 119.07 36.35 27.01 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 135.88 Td (H-14) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 119.07 62.31 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 78.85 135.88 Td (BAJO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 119.07 124.63 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 135.88 Td (src/model_trainer.py) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 126.38 Td (\(L148, L158\)) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 119.07 295.99 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 135.88 Td (Efecto secundario de escritura al cargar CSV y fillna\(median\) global previo a separar) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 126.38 Td (los pliegues CV.) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 92.07 36.35 27.01 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 108.87 Td (H-15) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 92.07 62.31 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 78.85 108.87 Td (BAJO) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 92.07 124.63 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 108.87 Td (README.md \267 fqrs_detector.md) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 99.37 Td (ROADMAP_ISSUES.md) Tj ET
+1 1 1 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 92.07 295.99 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 108.87 Td (Documentaci\363n obsoleta: README.md describe 1,850 muestras, ventana Hanning, 13) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 99.37 Td (biomarcadores, umbral 0.50 y sem\341foro 35%/65% de la versi\363n antigua.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+38 65.06 36.35 27.01 re B
+0.12 0.16 0.23 rg
+BT /F2 7.2 Tf 42.5 81.87 Td (H-16) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+74.35 65.06 62.31 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 78.85 81.87 Td (BAJO) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+136.66 65.06 124.63 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 141.16 81.87 Td (Ra\355z y resultados_caracteriz.) Tj ET
+0.97 0.98 0.995 rg
+0.79 0.83 0.88 RG
+0.45 w
+261.29 65.06 295.99 27.01 re B
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 81.87 Td (Carpetas vac\355as residuales \(DACF/DACF, Detecci-..., adfecgdb_real, fecgsyndb\),) Tj ET
+0.12 0.16 0.23 rg
+BT /F1 7.2 Tf 265.79 72.36 Td (copia duplicada data/cinc2013/a01 y CSVs antiguos de 1,850 filas.) Tj ET
+0.8 0.84 0.89 RG
+0.5 w
+38 30 m 557.28 30 l S
+0.4 0.46 0.54 rg
+BT /F1 7.2 Tf 38 20 Td (Informe de Auditor\355a T\351cnica Integral \227 Proyecto DACF \(Detecci\363n No Invasiva de Arritmias Fetales\)) Tj ET
+0.2 0.28 0.4 rg
+BT /F2 7.4 Tf 509.03 20 Td (P\341gina 5 de 6) Tj ET
+
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R /F4 6 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 6948 >>
+stream
+0.78 0.83 0.88 RG
+0.6 w
+38 811.89 m 557.28 811.89 l S
+0.28 0.36 0.48 rg
+BT /F2 7.3 Tf 38 816.89 Td (AUDITOR\315A T\311CNICA PROFUNDA Y TRAZABILIDAD DE DATASETS \227 PROYECTO DACF \(CARDIOFETAL AI\)) Tj ET
+0.06 0.11 0.22 rg
+BT /F2 12 Tf 38 776.89 Td (8. Plan Maestro de Mejoras de Implementaci\363n Recomendadas) Tj ET
+0.12 0.23 0.37 RG
+1.5 w
+38 772.39 m 557.28 772.39 l S
+0.11 0.24 0.42 rg
+BT /F2 9.8 Tf 38 751.39 Td (8.1 Gobernanza de Datasets, Particiones Auditables y Manejo Riguroso de Set-A / Set-B) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 737.19 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 737.19 Td (1. Saneamiento de artefactos y exportaci\363n de predicciones Out-Of-Fold:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 357.62 737.19 Td (Eliminar data/dataset_features_splits.csv,) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 725.36 Td (data/cinc2013/, las subcarpetas vac\355as y los CSVs de 1,850 filas. Modificar model_trainer.py para exportar) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 713.53 Td (data/oof_audit_predictions.csv con las probabilidades OOF \(LOPO y SGKF\) por ventana y por paciente, de modo que app.py) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 701.69 Td (pueda mostrar la predicci\363n ciega honesta \(fuera de entrenamiento\) al seleccionar pacientes de NIFEA DB.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 687.36 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 687.36 Td (2. Protocolo cient\355ficamente v\341lido para CinC 2013 Set-A y Set-B:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 330.59 687.36 Td (En Set-A: consolidar un script reproducible) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 675.53 Td (src/benchmark_fqrs_cinc2013.py contra los 75 archivos .fqrs, y evaluar la especificidad externa ML sin alterar la f\363rmula de) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 663.7 Td (Bradytachy_Score en tiempo de prueba, reportando especificidad por rangos de SQI \(>=0.50, >=0.65, >=0.80\). En Set-B:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 651.87 Td (corregir range\(1, 101\) para incluir b100 y sustituir procesar_set_b.py por un Estudio de Factibilidad Operativa en Cohorte Ciega) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 640.03 Td (No Etiquetada \(reportando % de registros con bSQI apto vs rechazado por ruido, separaci\363n fBPM vs mBPM y tasa de alertas) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 628.2 Td (positivas en trazos limpios bSQI >= 0.75, erradicando la invenci\363n circular de etiquetas m\351dicas\).) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 613.87 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 613.87 Td (3. Banco externo sint\351tico controlado para probar sensibilidad en arritmias \(FECGSYNDB\):) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 433.02 613.87 Td (Para subsanar la falta de un) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 602.04 Td (segundo dataset p\372blico con arritmias etiquetadas, utilizar FECGSYNDB comparando exclusivamente el escenario c3) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 590.21 Td (\(extras\355stoles fetales con verdad de campo exacta\) frente a c0 \(basal\) en distintos niveles de SNR \(0 a 12 dB\) como conjunto) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 578.37 Td (de prueba externo de sensibilidad y ablaci\363n.) Tj ET
+0.11 0.24 0.42 rg
+BT /F2 9.8 Tf 38 560.24 Td (8.2 Mejoras de Implementaci\363n en DSP, Entrenamiento ML, Estad\355stica e Interfaz Web) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 546.04 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 546.04 Td (4. Desacoplar el SQI el\351ctrico de la irregularidad del ritmo \(fqrs_detector.py\):) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 377.81 546.04 Td (Reformular calcular_sqi_senal_fetal\(\) para que) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 534.21 Td (mida SNR morfol\363gico de los picos fQRS, acuerdo inter-canal \(_calcular_bsqi_consenso entre >=2 candidatos\) y ausencia de) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 522.38 Td (sincron\355a materna, sin penalizar saltos RR producidos por extras\355stoles reales.) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 508.05 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 508.05 Td (5. Unificar Bradytachy_Score, eliminar doble peso e implementar Nested LOPO CV:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 401.26 508.05 Td (Centralizar Bradytachy_Score \372nicamente) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 496.21 Td (en feature_extraction.py bajo criterios ACOG/FIGO \(110-160 bpm\); retirar class_weight='balanced' en RF/ET/LR para respetar) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 484.38 Td (la paridad 1:1 de _calcular_pesos_clinicos\(\); encapsular SimpleImputer + RobustScaler + clasificador en un Pipeline; e) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 472.55 Td (implementar Nested CV \(ajustando calibraci\363n sigmoidea de Platt y umbral \363ptimo dentro de cada bucle interno de 23 pacientes) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 460.72 Td (antes de predecir al paciente 24\).) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 446.39 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 446.39 Td (6. Sincronizar app.py con DiagnosticoArritmiaFetalPipeline, bloquear bajo SQI y corregir SHAP:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 456.65 446.39 Td (Conectar app.py directamente) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 434.55 Td (a DiagnosticoArritmiaFetalPipeline sobre grabaciones completas de NIFEA DB \(y ventanear siempre a 60 s / paso 30 s) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 422.72 Td (cualquier archivo WFDB o CSV subido por el usuario\), bloquear el diagn\363stico autom\341tico si bSQI < 0.45 \('Se\361al No) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 410.89 Td (Concluyente \227 Reposicionar Electrodos'\) y calcular SHAP sobre modelo.predict_proba del VotingClassifier completo) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 399.06 Td (\(shap.Explainer con fondo escalado\).) Tj ET
+0.12 0.24 0.44 rg
+BT /F2 8.7 Tf 40 384.73 Td (\225) Tj ET
+0.07 0.11 0.2 rg
+BT /F2 8.7 Tf 50 384.73 Td (7. Corregir scripts estad\355sticos y documentaci\363n del repositorio:) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 322.69 384.73 Td (En visualizar_caracterizacion.py eliminar) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 372.89 Td (MAX_MUESTRAS=100, separar NIFEA_DB de CinC_2013, incluir los 6 biomarcadores de ectopia, calcular pruebas de) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 361.06 Td (hip\363tesis agregadas por paciente \(N=24, evitando pseudorreplicaci\363n\) y categorizar subtipos reales \(Extras\355stole Normoc\341rdica) Tj ET
+0.13 0.17 0.24 rg
+BT /F1 8.7 Tf 50 349.23 Td (vs Taquicardia >160 vs Bradicardia <110\), actualizando finalmente README.md y fqrs_detector.md.) Tj ET
+0.8 0.84 0.89 RG
+0.5 w
+38 30 m 557.28 30 l S
+0.4 0.46 0.54 rg
+BT /F1 7.2 Tf 38 20 Td (Informe de Auditor\355a T\351cnica Integral \227 Proyecto DACF \(Detecci\363n No Invasiva de Arritmias Fetales\)) Tj ET
+0.2 0.28 0.4 rg
+BT /F2 7.4 Tf 509.03 20 Td (P\341gina 6 de 6) Tj ET
+
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000157 00000 n 
+0000000254 00000 n 
+0000000356 00000 n 
+0000000461 00000 n 
+0000000556 00000 n 
+0000000718 00000 n 
+0000013156 00000 n 
+0000013319 00000 n 
+0000030965 00000 n 
+0000031129 00000 n 
+0000046173 00000 n 
+0000046337 00000 n 
+0000060564 00000 n 
+0000060728 00000 n 
+0000079082 00000 n 
+0000079246 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+86247
+%%EOF

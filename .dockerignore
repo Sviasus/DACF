@@ -1,0 +1,27 @@
+# Control de versiones y cachés de entorno
+.git
+.gitignore
+.devcontainer
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Dependencias locales y artefactos intermedios del frontend (se compilan en Stage 1)
+web/frontend/node_modules/
+web/frontend/.vite/
+web/dist/
+
+# Directorios de experimentación, reportes pesados y datasets sintéticos no requeridos en runtime
+scratch/
+resultados_caracterizacion/
+resultados_preprocesamiento/
+data/fecgsyndb/
+data/*.png
+*.pdf

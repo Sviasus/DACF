@@ -64,3 +64,7 @@ desktop.ini
 
 # Scripts y experimentos temporales
 scratch/
+
+# Dependencias y caché de Frontend Web
+node_modules/
+web/frontend/.vite/
